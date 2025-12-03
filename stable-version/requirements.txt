@@ -1,0 +1,8 @@
+pandas
+openpyxl
+jinja2
+python-docx
+docxtpl
+matplotlib
+numpy
+spire.doc

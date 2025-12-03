@@ -1,0 +1,1199 @@
+Group Owner,Vessel,Host Name,User,Incident Count,Software Count,Hardware Count,Mitigated,Tamper,OS,Log,Blocked,Deleted,Quarantined,Disinfected,Terminated,Actions Recorded
+ABO Shoten Ltd,ASL SYMPHONY,BRIDGEPC2,USER,0,84,1,0,0,0,No,0,0,0,0,0,
+ABO Shoten Ltd,ASL SYMPHONY,CHIEFENGINEER,USER,0,72,1,0,0,0,No,0,0,0,0,0,
+ABO Shoten Ltd,ASL SYMPHONY,ECR,User,0,83,1,0,0,0,No,0,0,0,0,0,
+ABO Shoten Ltd,ASL SYMPHONY,MASTERCABIN,USER,0,59,1,0,0,0,No,0,0,0,0,0,
+ABO Shoten Ltd,ASL SYMPHONY,MASTERPC,USER,0,79,1,0,0,0,No,0,0,0,0,0,
+ABO Shoten Ltd,ASL SYMPHONY,SHIPSOFFICE1,User,0,70,1,0,0,0,No,0,0,0,0,0,
+ABO Shoten Ltd,ASL SYMPHONY,SHIPSOFFICE2,USER,0,57,1,0,0,0,No,0,0,0,0,0,
+Capital Maritime and Trading,AMEMPTOS,1E,LENOVO,0,0,1,0,0,0,No,0,0,0,0,0,
+Capital Maritime and Trading,AMEMPTOS,MASTER-PC,MASTER,0,1,1,0,0,0,No,0,0,0,0,0,
+Capital Maritime and Trading,AMIGO II,BRIDGE-PC,USER,0,45,1,0,0,0,No,0,0,0,0,0,
+Capital Maritime and Trading,AMIGO II,BRIDGEPC2,AMIGO II,0,14,1,0,0,0,No,0,0,0,0,0,
+Capital Maritime and Trading,AMIGO II,CHENG-PC,ADMINISTRATOR,0,14,1,0,0,0,No,0,0,0,0,0,
+Capital Maritime and Trading,AMIGO II,CREW-PC,Amigo II,0,11,1,0,0,0,No,0,0,0,0,0,
+Capital Maritime and Trading,AMIGO II,DECKOFFICE,USER,0,58,1,0,0,0,No,0,0,0,0,0,
+Capital Maritime and Trading,AMIGO II,ECR-PC1,ADMINISTRATOR,0,13,1,0,0,0,No,0,0,0,0,0,
+Capital Maritime and Trading,AMIGO II,ECR-PC2,ADMINISTRATOR,0,65,1,0,0,0,No,0,0,0,0,0,
+Capital Maritime and Trading,AMIGO II,MASTERCABIN-PC,ADMINISTRATOR,0,15,1,0,0,0,No,0,0,0,0,0,
+Capital Maritime and Trading,ARGEUS,CHART-BACKUP,BRIDGE-PC,0,42,1,0,0,0,No,0,0,0,0,0,
+Capital Maritime and Trading,ARGEUS,CHENG-PC,CHENG-PC,0,23,1,0,0,0,No,0,0,0,0,0,
+Capital Maritime and Trading,ARGEUS,CHOFF-PC,CHOFF-PC,0,14,1,0,0,0,No,0,0,0,0,0,
+Capital Maritime and Trading,ARGEUS,DESKTOP-1F8GKR0,BRIDGE-PC2,0,33,1,0,0,0,No,0,0,0,0,0,
+Capital Maritime and Trading,ARGEUS,DESKTOP-FFIOE4D,CCR-PC,0,20,1,0,0,0,No,0,0,0,0,0,
+Capital Maritime and Trading,ARGEUS,MASTER-PC,USER,0,4,1,0,0,0,No,0,0,0,0,0,
+Capital Maritime and Trading,THYME,RRM,OTH,0,15,1,0,0,0,No,0,0,0,0,0,
+EXCEPTION VESSEL GROUP,SUNFLYTE,BRIDGE1-9228813,DELL,0,54,1,0,0,0,No,0,0,0,0,0,
+EXCEPTION VESSEL GROUP,SUNFLYTE,BRIDGE2-9228813,ADMINISTRATOR,0,71,1,0,0,0,No,0,0,0,0,0,
+EXCEPTION VESSEL GROUP,SUNFLYTE,CCR-9228813,HP,0,13,1,0,0,0,No,0,0,0,0,0,
+EXCEPTION VESSEL GROUP,SUNFLYTE,CHENG-9228813,HP,0,34,1,0,0,0,No,0,0,0,0,0,
+EXCEPTION VESSEL GROUP,SUNFLYTE,ECR-PC,User,0,26,1,0,0,0,No,0,0,0,0,0,
+EXCEPTION VESSEL GROUP,SUNFLYTE,GM0MJLEK,User,0,24,1,0,0,0,No,0,0,0,0,0,
+EXCEPTION VESSEL GROUP,SUNFLYTE,MASTER-9228813,Dell,0,52,1,0,0,0,No,0,0,0,0,0,
+EXCEPTION VESSEL GROUP,VITALITY,BRIDGE1,User,0,25,1,0,0,0,No,0,0,0,0,0,
+EXCEPTION VESSEL GROUP,VITALITY,CAP-PC,DELL,0,45,1,0,0,0,No,0,0,0,0,0,
+EXCEPTION VESSEL GROUP,VITALITY,CHARTWORLD-PC,USER,0,39,1,0,0,0,No,0,0,0,0,0,
+EXCEPTION VESSEL GROUP,VITALITY,CHENG-VITALITY,DELL,0,24,1,0,0,0,No,0,0,0,0,0,
+EXCEPTION VESSEL GROUP,VITALITY,ECR-PC,USER,0,17,1,0,0,0,No,0,0,0,0,0,
+EXCEPTION VESSEL GROUP,VITALITY,ECR1-VITALITY,ECR,0,36,1,0,0,0,No,0,0,0,0,0,
+Eastern Pacific Shipping Pte Ltd,INDIAN SOLIDARITY,BRIDGE-INDIANSOLIDARITY,BRIDGE,0,6,1,0,0,0,No,0,0,0,0,0,
+Eastern Pacific Shipping Pte Ltd,INDIAN SOLIDARITY,RRM-INDIANSOLIDARITY2,RRM,0,50,1,0,0,0,No,0,0,0,0,0,
+Eastern Pacific Shipping Pte Ltd,Wugang Caifu,BRIDGE-WUGANGCAIFU,BRIDGE,0,42,1,0,0,0,No,0,0,0,0,0,
+Eastern Pacific Shipping Pte Ltd,Wugang Caifu,CCR,HP,0,19,1,0,0,0,No,0,0,0,0,0,
+Eastern Pacific Shipping Pte Ltd,Wugang Caifu,CHENG-WUGANGCAIFU,CHENG,0,4,1,0,0,0,No,0,0,0,0,0,
+Eastern Pacific Shipping Pte Ltd,Wugang Caifu,ECR-WUGANGCAIFU,ECR,0,53,1,0,0,0,No,0,0,0,0,0,
+Eastern Pacific Shipping Pte Ltd,Wugang Caifu,MSO-WUGANGCAIFU,MSO,0,2,1,0,0,0,No,0,0,0,0,0,
+Eastern Pacific Shipping Pte Ltd,Wugang Caifu,RRM-WUGANGCAIFU,RRM,0,59,1,0,0,0,No,0,0,0,0,0,
+Eastern Pacific Shipping Pte Ltd,Wugang Caifu,VOYAGER-MAIN,HP,0,32,1,0,0,0,No,0,0,0,0,0,
+GSD DENIZCLIK GAYRIMENKUL INSAAT SA,S SELIM,CHART-BACKUP,LENOVO,0,37,1,0,0,0,No,0,0,0,0,0,
+GSD DENIZCLIK GAYRIMENKUL INSAAT SA,S SELIM,DESKTOP-A9K38DM,S.SELIM,0,27,1,0,0,0,No,0,0,0,0,0,
+GSD DENIZCLIK GAYRIMENKUL INSAAT SA,S SELIM,ECR-PC,S.Selim,0,27,1,0,0,0,No,0,0,0,0,0,
+GSD DENIZCLIK GAYRIMENKUL INSAAT SA,S SELIM,EMAIL-PC,EMAIL-PC,0,21,1,0,0,0,No,0,0,0,0,0,
+GSD DENIZCLIK GAYRIMENKUL INSAAT SA,S SELIM,MASTER-PC,MASTER-PC,0,21,1,0,0,0,No,0,0,0,0,0,
+GSD DENIZCLIK GAYRIMENKUL INSAAT SA,S SELIM,MASTERPC,S.Selim,0,29,1,0,0,0,No,0,0,0,0,0,
+GSD DENIZCLIK GAYRIMENKUL INSAAT SA,S SELIM,SHIPS-OFFICE,SHIPS-OFFICE,0,18,1,0,0,0,No,0,0,0,0,0,
+K Squared INC,GEMMA,BRIDGE-PC-1,BRIDGE-PC 1,0,22,1,0,0,0,No,0,0,0,0,0,
+K Squared INC,GEMMA,BRIDGE-PC-2,Admin-PC,0,26,1,0,0,0,No,0,0,0,0,0,
+K Squared INC,GEMMA,CHENG-PC,CHENG-PC,0,17,1,0,0,0,No,0,0,0,0,0,
+K Squared INC,GEMMA,EMAIL-PC,Owner,0,43,1,0,0,0,No,0,0,0,0,0,
+K Squared INC,GEMMA,MASTER-PC,Admin-PC,0,15,1,0,0,0,No,0,0,0,0,0,
+K Squared INC,GEMMA,SHIPS-OFFICE-1,SHIPS OFFICE 1,0,17,1,0,0,0,No,0,0,0,0,0,
+K Squared INC,GEMMA,SHIPS-OFFICE-2,SHIPS-OFFICE 2,0,17,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,AFRICAN FLAMINGO,AFM5,USER,0,35,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,AFRICAN FLAMINGO,AFM7,PC,0,31,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,AFRICAN FLAMINGO,CHART-BACKUP,CHART-BACKUP,0,9,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,AFRICAN FLAMINGO,EMAIL-PC,EMAIL-PC,0,43,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,AFRICAN FLAMINGO,MASTER-PC,MASTER-PC,0,33,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,AFRICAN FLAMINGO,SHIPSOFFICE1,SHIPS-OFFICE,0,24,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,AFRICAN FLAMINGO,SHIPSOFFICECREW3,SHIPSOFFICE-CREW,0,7,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,J MARE,BACKUP-CHARTPC,BackUp-ChartPC,0,18,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,J MARE,BRIDGE-EMAILPC,BRIDGE-EMAIL PC,0,8,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,J MARE,CHARTWORLD-PC,CHARTWORLD-PC,0,44,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,J MARE,CHENG-PC,CHENG-PC,0,5,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,J MARE,CONTROLROOM,CONTROL ROOM,0,6,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,J MARE,DESKTOP-1KHD9OS,Master-PC,0,14,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,J MARE,DESKTOP-GFDRNKE,Cheng-PC,0,14,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,J MARE,DESKTOP-V342K0S,ECR,0,19,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,J MARE,EMAIL-PC,EMAIL-PC,0,24,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,J MARE,MASTER-PC,MASTER-PC,0,38,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,J MARE,SHIPSOFFICE-1,SHIPSOFFICE-1,0,6,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,J MARE,SHIPSOFFICE-2,SHIPS-OFFICE 2,0,6,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,MAERSK HAI PHONG,CHART-BACKUP,CHART-BACKUP,0,22,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,MAERSK HAI PHONG,CHENG-PC,Chief Engineer,0,14,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,MAERSK HAI PHONG,CREW-PC,Crew PC,0,1,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,MAERSK HAI PHONG,DESKTOP-380DH9K,ECR,0,12,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,MAERSK HAI PHONG,ECR-PC,ECR PC,0,17,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,MAERSK HAI PHONG,EMAIL-PC,EMAIL PC,0,3,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,MAERSK HAI PHONG,KOCKUMSONICSPC1,LOADMASTER,0,1,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,MAERSK HAI PHONG,MASTER-PC,MASTER PC,0,17,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,NICHOLAS STANFORD,CHARTWORLD-PC,CHARTWORLD-PC,0,42,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,NICHOLAS STANFORD,ECR-PC,ECR,0,14,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,NICHOLAS STANFORD,EMAIL-PC,EMAIL-PC,0,7,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,NICHOLAS STANFORD,MASTER-CABIN,MASTER-PC,0,6,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,NICHOLAS STANFORD,SHIPSOFFICE-PC1,SHIPS OFFICE 1,0,14,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,NICHOLAS STANFORD,SHIPSOFFICE-PC2,SHIPS OFFICE 2,0,16,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,PRISCILLA,BRIDGEPC,User,0,79,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,PRISCILLA,COMMUNICATIONPC,User,0,71,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,PRISCILLA,ECR,User,0,65,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,PRISCILLA,MASTERPC,USER,0,63,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,PRISCILLA,SHIPOFFICE1,User,0,60,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,PRISCILLA,SHIPOFFICE2,User,0,67,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,PRISCILLA,SHIPOFFICE3,USER,0,49,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,SAPHIRA,CAPT,mm,0,24,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,SAPHIRA,CHART,mm,0,41,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,SAPHIRA,CONF-ROOM,SPR-Conf,0,11,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,SAPHIRA,ECR,MM,0,29,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,SAPHIRA,OFFICE-PC2,OFFICE_PC2,0,9,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,SAPHIRA,OFFICE2,office2,0,8,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,SAPHIRA,RADIO,mm,0,40,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,SARAH,CHART-PC,CHART-PC,0,26,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,SARAH,DESKTOP-8DNDI5M,pc,0,16,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,SARAH,ECR-PC,ECR-PC,0,15,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,SARAH,EMAIL-PC,EMAIL-PC,0,31,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,SARAH,MASTER-PC,MASTER-PC,0,18,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,SARAH,OFFICE-CHOFF,OFFICE-CHOFF,0,16,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Japan,SARAH,OFFICE-CREW,OFFICE-CREW,0,19,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Singapore,Epic Harmony,BRIDGE-DESKTOP,Wilbert Saliot,0,61,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Singapore,Epic Harmony,CAPTAIN,HP,0,60,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Singapore,Epic Harmony,CHENG,HP,0,40,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Singapore,Epic Harmony,ENGINE,PC,0,49,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Singapore,Epic Harmony,EPHCOMMS,DPWH-BOHOL 2ND DEO,0,41,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Singapore,Epic Harmony,SHIPSOFFICE1,HP,0,41,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Singapore,Epic Harmony,SHIPSOFFICE2,hp,0,28,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Singapore,Epic Harmony,SHIPSOFFICE3,MM,0,42,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Singapore,Grace Louise,CAPTAIN,PC,0,64,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Singapore,Grace Louise,CHIEFENGINEER,PC,0,41,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Singapore,Grace Louise,GRL8,kioskUser0,0,44,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Singapore,Grace Louise,WHEELHOUSE1,pc,0,68,1,0,0,0,No,0,0,0,0,0,
+Kambara Kisen Singapore,Lady Bellamelia,VISITORS-PC,LADY BELLAMELIA,0,43,1,0,0,0,No,0,0,0,0,0,
+MX Bulk Ltd,Greeba Manx,CHART-PC,USER,0,28,1,0,0,0,No,0,0,0,0,0,
+MX Bulk Ltd,Greeba Manx,DESKTOP-AT3BCHH,USER,0,13,1,0,0,0,No,0,0,0,0,0,
+MX Bulk Ltd,Greeba Manx,DESKTOP-J0JE8FO,USER,0,11,1,0,0,0,No,0,0,0,0,0,
+MX Bulk Ltd,Greeba Manx,ECR-PC,User,0,14,1,0,0,0,No,0,0,0,0,0,
+MX Bulk Ltd,Greeba Manx,EMAIL-PC,USER,0,10,1,0,0,0,No,0,0,0,0,0,
+MX Bulk Ltd,Greeba Manx,MASTER-PC,USER,0,29,1,0,0,0,No,0,0,0,0,0,
+MX Bulk Ltd,Greeba Manx,SHIPS-OFFICE1,USER,0,14,1,0,0,0,No,0,0,0,0,0,
+MX Bulk Ltd,Greeba Manx,SHIPS-OFFICE2,USER,0,15,1,0,0,0,No,0,0,0,0,0,
+MX Bulk Ltd,Kirry Manx,BRIDGE,User,0,33,1,0,0,0,No,0,0,0,0,0,
+MX Bulk Ltd,Kirry Manx,CHART-PC,User,0,6,1,0,0,0,No,0,0,0,0,0,
+MX Bulk Ltd,Kirry Manx,CHENG-PC,USER,0,15,1,0,0,0,No,0,0,0,0,0,
+MX Bulk Ltd,Kirry Manx,ECR-PC,User,0,16,1,0,0,0,No,0,0,0,0,0,
+MX Bulk Ltd,Kirry Manx,MASTER-PC,User,0,16,1,0,0,0,No,0,0,0,0,0,
+MX Bulk Ltd,Kirry Manx,SHIPS-OFC2,USER,0,5,1,0,0,0,No,0,0,0,0,0,
+MX Bulk Ltd,Maye Manx,BRIDGE,LENOVO,0,50,1,0,0,0,No,0,0,0,0,0,
+MX Bulk Ltd,Maye Manx,CHARD,Richard,0,114,1,0,0,0,No,0,0,0,0,0,
+MX Bulk Ltd,Maye Manx,CHART-PC,User,0,42,1,0,0,0,No,0,0,0,0,0,
+MX Bulk Ltd,Maye Manx,CHENG-PC,User,0,5,1,0,0,0,No,0,0,0,0,0,
+MX Bulk Ltd,Maye Manx,ECR-PC,User,0,7,1,0,0,0,No,0,0,0,0,0,
+MX Bulk Ltd,Maye Manx,EMAIL-PC,User,0,37,1,0,0,0,No,0,0,0,0,0,
+MX Bulk Ltd,Maye Manx,MASTER-PC,User,0,5,1,0,0,0,No,0,0,0,0,0,
+MX Bulk Ltd,Maye Manx,NAVBACKUP-PC,HMC,0,39,1,0,0,0,No,0,0,0,0,0,
+MX Bulk Ltd,Maye Manx,SHIPS-OFFICE1,User,0,29,1,0,0,0,No,0,0,0,0,0,
+MX Bulk Ltd,Maye Manx,SHIPS-OFFICE2,User,0,23,1,0,0,0,No,0,0,0,0,0,
+MX Bulk Ltd,Ursula Manx,1STENGINEER,PC,0,16,1,0,0,0,No,0,0,0,0,0,
+MX Bulk Ltd,Ursula Manx,CHIEF-ENG-PC,PC,0,36,1,0,0,0,No,0,0,0,0,0,
+MX Bulk Ltd,Ursula Manx,CHIEFOFFICER,PC,0,19,1,0,0,0,No,0,0,0,0,0,
+MX Bulk Ltd,Ursula Manx,DESKTOP-Q3U2PDV,PC,0,32,1,0,0,0,No,0,0,0,0,0,
+MX Bulk Ltd,Ursula Manx,ECR,mm,0,27,1,0,0,0,No,0,0,0,0,0,
+MX Bulk Ltd,Ursula Manx,MAIN-COMMUNICATION-PC,pc,0,56,1,0,0,0,No,0,0,0,0,0,
+MX Bulk Ltd,Ursula Manx,MASTER-PC,MM,0,46,1,0,0,0,No,0,0,0,0,0,
+MX Bulk Ltd,Ursula Manx,SHIP-OFFICE-PC,mm,0,30,1,0,0,0,No,0,0,0,0,0,
+MX Bulk Ltd,Ursula Manx,URM-STANDALONE,ADMIN,0,33,1,0,0,0,No,0,0,0,0,0,
+Managed Computers,ABO Shoten Ltd,BRIDGEPC2,USER,16,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 4; File Quarantined = 4
+Managed Computers,ABO Shoten Ltd,BRIDGEPC2,User,16,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 4; File Quarantined = 4
+Managed Computers,ABO Shoten Ltd,CHIEFENGINEER,USER,18,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1; Application Terminated = 1
+Managed Computers,ABO Shoten Ltd,CHIEFENGINEER,User,18,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1; Application Terminated = 1
+Managed Computers,ABO Shoten Ltd,ECR,USER,41,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 16; Application Terminated = 9
+Managed Computers,ABO Shoten Ltd,ECR,User,41,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 16; Application Terminated = 9
+Managed Computers,ABO Shoten Ltd,MASTERCABIN,User,12,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 1
+Managed Computers,ABO Shoten Ltd,MASTERPC,USER,16,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 7
+Managed Computers,ABO Shoten Ltd,MASTERPC,User,16,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 7
+Managed Computers,ABO Shoten Ltd,SHIPSOFFICE1,USER,18,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 3; File Quarantined = 2
+Managed Computers,ABO Shoten Ltd,SHIPSOFFICE1,User,18,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 3; File Quarantined = 2
+Managed Computers,ABO Shoten Ltd,SHIPSOFFICE2,USER,16,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 5
+Managed Computers,ABO Shoten Ltd,SHIPSOFFICE2,User,16,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 5
+Managed Computers,Capital Maritime and Trading,1E,LENOVO,12,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 5
+Managed Computers,Capital Maritime and Trading,BRIDGE-PC,USER,8,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Capital Maritime and Trading,BRIDGE-PC,user,8,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Capital Maritime and Trading,CHART-BACKUP,BRIDGE-PC,4,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Capital Maritime and Trading,CHENG-PC,ADMINISTRATOR,2662,0,0,0,0,0,Yes,0,0,0,0,0,Access Denied = 2653; File Quarantined = 1
+Managed Computers,Capital Maritime and Trading,CHENG-PC,Administrator,2662,0,0,0,0,0,Yes,0,0,0,0,0,Access Denied = 2653; File Quarantined = 1
+Managed Computers,Capital Maritime and Trading,CHENG-PC,CHENG-PC,4,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Capital Maritime and Trading,CHOFF-PC,CHOFF-PC,4,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Capital Maritime and Trading,CREW-PC,Amigo II,9,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 1
+Managed Computers,Capital Maritime and Trading,DECKOFFICE,USER,7,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Capital Maritime and Trading,DESKTOP-1F8GKR0,BRIDGE-PC2,3,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Capital Maritime and Trading,DESKTOP-FFIOE4D,CCR-PC,11,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 5
+Managed Computers,Capital Maritime and Trading,ECR-PC1,ADMINISTRATOR,9,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Capital Maritime and Trading,ECR-PC1,Administrator,9,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Capital Maritime and Trading,ECR-PC1,ECR-PC1,4,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Capital Maritime and Trading,ECR-PC2,ADMINISTRATOR,3,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Capital Maritime and Trading,ECR-PC2,Administrator,3,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Capital Maritime and Trading,MASTER-PC,MASTER,14,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Capital Maritime and Trading,MASTER-PC,Master,14,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Capital Maritime and Trading,MASTER-PC,USER,6,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 2
+Managed Computers,Capital Maritime and Trading,MASTER-PC,user,6,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 2
+Managed Computers,Capital Maritime and Trading,MASTERCABIN-PC,Administrator,2,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Capital Maritime and Trading,RRM,OTH,10,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 2; Service Deleted = 1
+Managed Computers,EXCEPTION VESSEL GROUP,BRIDGE1,User,12,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 8
+Managed Computers,EXCEPTION VESSEL GROUP,BRIDGE1-9228813,DELL,11,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,EXCEPTION VESSEL GROUP,BRIDGE2-9228813,ADMINISTRATOR,4,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,EXCEPTION VESSEL GROUP,BRIDGE2-9228813,Administrator,4,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,EXCEPTION VESSEL GROUP,CAP-PC,DELL,7,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,EXCEPTION VESSEL GROUP,CCR-9228813,HP,133,0,0,0,0,0,Yes,128,0,0,0,0,Blocked = 128; Application Terminated = 1
+Managed Computers,EXCEPTION VESSEL GROUP,CHARTWORLD-PC,USER,10,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 5
+Managed Computers,EXCEPTION VESSEL GROUP,CHARTWORLD-PC,User,10,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 5
+Managed Computers,EXCEPTION VESSEL GROUP,CHENG-9228813,HP,195,0,0,0,0,0,Yes,181,0,0,0,0,Blocked = 181; Application Terminated = 6; Exe Download Blocked = 1
+Managed Computers,EXCEPTION VESSEL GROUP,CHENG-VITALITY,DELL,27,0,0,0,0,0,Yes,11,0,0,0,0,Blocked = 11
+Managed Computers,EXCEPTION VESSEL GROUP,ECR-PC,USER,118,0,0,0,0,0,Yes,84,0,0,0,0,Blocked = 84; Application Terminated = 8
+Managed Computers,EXCEPTION VESSEL GROUP,ECR-PC,USER,118,0,0,0,0,0,Yes,84,0,0,0,0,Blocked = 84; Application Terminated = 8
+Managed Computers,EXCEPTION VESSEL GROUP,ECR-PC,User,118,0,0,0,0,0,Yes,84,0,0,0,0,Blocked = 84; Application Terminated = 8
+Managed Computers,EXCEPTION VESSEL GROUP,ECR-PC,User,118,0,0,0,0,0,Yes,84,0,0,0,0,Blocked = 84; Application Terminated = 8
+Managed Computers,EXCEPTION VESSEL GROUP,ECR1-VITALITY,ECR,5,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 4
+Managed Computers,EXCEPTION VESSEL GROUP,GM0MJLEK,User,10,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 5
+Managed Computers,Eastern Pacific Shipping Pte Ltd,BRIDGE-INDIANSOLIDARITY,BRIDGE,10,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Eastern Pacific Shipping Pte Ltd,CCR,HP,4,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Eastern Pacific Shipping Pte Ltd,CHENG-WUGANGCAIFU,CHENG,32,0,0,0,0,0,Yes,0,0,0,0,0,Download Failed = 18; File Quarantined = 12
+Managed Computers,Eastern Pacific Shipping Pte Ltd,ECR-WUGANGCAIFU,ECR,83,0,0,0,0,0,Yes,0,0,0,0,0,Download Failed = 80; File Quarantined = 1
+Managed Computers,Eastern Pacific Shipping Pte Ltd,MSO-WUGANGCAIFU,MSO,4,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Eastern Pacific Shipping Pte Ltd,RRM-INDIANSOLIDARITY2,RRM,31,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 7; Application Terminated = 3
+Managed Computers,Eastern Pacific Shipping Pte Ltd,RRM-WUGANGCAIFU,RRM,46,0,0,0,0,0,Yes,0,0,0,0,0,Download Failed = 42
+Managed Computers,Eastern Pacific Shipping Pte Ltd,VOYAGER-MAIN,HP,17,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 10; File Quarantined = 4
+Managed Computers,GSD DENIZCLIK GAYRIMENKUL INSAAT SA,CHART-BACKUP,LENOVO,14,0,0,0,0,0,Yes,5,0,0,0,0,Blocked = 5
+Managed Computers,GSD DENIZCLIK GAYRIMENKUL INSAAT SA,CHART-BACKUP,lenovo,14,0,0,0,0,0,Yes,5,0,0,0,0,Blocked = 5
+Managed Computers,GSD DENIZCLIK GAYRIMENKUL INSAAT SA,DESKTOP-A9K38DM,S.SELIM,17,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 6; File Quarantined = 6; File Deleted = 3
+Managed Computers,GSD DENIZCLIK GAYRIMENKUL INSAAT SA,ECR-PC,S.Selim,5,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 3
+Managed Computers,GSD DENIZCLIK GAYRIMENKUL INSAAT SA,MASTER-PC,MASTER-PC,9,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 9
+Managed Computers,GSD DENIZCLIK GAYRIMENKUL INSAAT SA,SHIPS-OFFICE,SHIPS-OFFICE,6,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,K Squared INC,BRIDGE-PC-1,BRIDGE-PC 1,18,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,K Squared INC,CHENG-PC,CHENG-PC,14,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,K Squared INC,EMAIL-PC,Owner,5,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,K Squared INC,MASTER-PC,Admin-PC,4,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,K Squared INC,SHIPS-OFFICE-1,SHIPS OFFICE 1,18,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 2
+Managed Computers,K Squared INC,SHIPS-OFFICE-2,SHIPS-OFFICE 2,15,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Kambara Kisen Japan,AFM5,USER,9,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 5
+Managed Computers,Kambara Kisen Japan,AFM5,User,9,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 5
+Managed Computers,Kambara Kisen Japan,AFM7,pc,11,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Kambara Kisen Japan,BACKUP-CHARTPC,BackUp-ChartPC,5,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Kambara Kisen Japan,BRIDGE-EMAILPC,BRIDGE-EMAIL PC,9,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Kambara Kisen Japan,BRIDGEPC,User,4,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 2; Application Terminated = 2
+Managed Computers,Kambara Kisen Japan,CAPT,MM,18,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Kambara Kisen Japan,CAPT,mm,18,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Kambara Kisen Japan,CE,MM,1,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Kambara Kisen Japan,CHART,MM,22,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 11
+Managed Computers,Kambara Kisen Japan,CHART,mm,22,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 11
+Managed Computers,Kambara Kisen Japan,CHART-BACKUP,CHART-BACKUP,6,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Kambara Kisen Japan,CHART-BACKUP,CHART-BACKUP,6,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Kambara Kisen Japan,CHART-PC,CHART-PC,16,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Kambara Kisen Japan,CHARTWORLD-PC,CHARTWORLD-PC,15,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 4; Application Terminated = 1
+Managed Computers,Kambara Kisen Japan,CHARTWORLD-PC,CHARTWORLD-PC,15,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 4; Application Terminated = 1
+Managed Computers,Kambara Kisen Japan,CHENG-PC,CHENG-PC,5,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Kambara Kisen Japan,CHENG-PC,Chief Engineer,3,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Kambara Kisen Japan,COMMUNICATIONPC,USER,9,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 4
+Managed Computers,Kambara Kisen Japan,COMMUNICATIONPC,User,9,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 4
+Managed Computers,Kambara Kisen Japan,CONF-ROOM,SPR-Conf,15,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Kambara Kisen Japan,CONTROLROOM,CONTROL ROOM,10,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 2
+Managed Computers,Kambara Kisen Japan,CREW-PC,Crew PC,10,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 7
+Managed Computers,Kambara Kisen Japan,DESKTOP-1KHD9OS,Master-PC,5,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Kambara Kisen Japan,DESKTOP-380DH9K,ECR,3,0,0,0,0,0,Yes,1,0,0,0,0,Blocked = 1
+Managed Computers,Kambara Kisen Japan,DESKTOP-8DNDI5M,pc,10,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Kambara Kisen Japan,DESKTOP-GFDRNKE,Cheng-PC,3,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Kambara Kisen Japan,DESKTOP-V342K0S,ECR,10,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 4; File Quarantined = 1
+Managed Computers,Kambara Kisen Japan,ECR,MM,16,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 3
+Managed Computers,Kambara Kisen Japan,ECR,USER,12,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 4; Service Deleted = 4
+Managed Computers,Kambara Kisen Japan,ECR,User,12,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 4; Service Deleted = 4
+Managed Computers,Kambara Kisen Japan,ECR,mm,16,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 3
+Managed Computers,Kambara Kisen Japan,ECR-PC,ECR,7,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Kambara Kisen Japan,ECR-PC,ECR PC,5,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Kambara Kisen Japan,ECR-PC,ECR-PC,10,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 1
+Managed Computers,Kambara Kisen Japan,EMAIL-PC,EMAIL PC,5,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Kambara Kisen Japan,EMAIL-PC,EMAIL-PC,31,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 9; File Deleted = 3; Application Terminated = 1
+Managed Computers,Kambara Kisen Japan,EMAIL-PC,EMAIL-PC,31,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 9; File Deleted = 3; Application Terminated = 1
+Managed Computers,Kambara Kisen Japan,EMAIL-PC,EMAIL-PC,31,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 9; File Deleted = 3; Application Terminated = 1
+Managed Computers,Kambara Kisen Japan,EMAIL-PC,EMAIL-PC,31,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 9; File Deleted = 3; Application Terminated = 1
+Managed Computers,Kambara Kisen Japan,KOCKUMSONICSPC1,Loadmaster,3,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Kambara Kisen Japan,MASTER-CABIN,MASTER-PC,2,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Kambara Kisen Japan,MASTER-PC,MASTER PC,4,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Kambara Kisen Japan,MASTER-PC,MASTER-PC,27,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 2
+Managed Computers,Kambara Kisen Japan,MASTER-PC,MASTER-PC,27,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 2
+Managed Computers,Kambara Kisen Japan,MASTER-PC,MASTER-PC,27,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 2
+Managed Computers,Kambara Kisen Japan,MASTERPC,USER,11,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 3
+Managed Computers,Kambara Kisen Japan,MASTERPC,User,11,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 3
+Managed Computers,Kambara Kisen Japan,OFFICE-CHOFF,OFFICE-CHOFF,14,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Kambara Kisen Japan,OFFICE-CREW,OFFICE-CREW,6,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Kambara Kisen Japan,OFFICE-PC2,OFFICE_PC2,4,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Kambara Kisen Japan,OFFICE2,office2,17,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 2; Application Terminated = 1
+Managed Computers,Kambara Kisen Japan,RADIO,MM,10,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 2
+Managed Computers,Kambara Kisen Japan,RADIO,mm,10,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 2
+Managed Computers,Kambara Kisen Japan,SHIPOFFICE1,User,7,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 3; File Quarantined = 2
+Managed Computers,Kambara Kisen Japan,SHIPOFFICE2,USER,26,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 11; File Quarantined = 2
+Managed Computers,Kambara Kisen Japan,SHIPOFFICE2,User,26,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 11; File Quarantined = 2
+Managed Computers,Kambara Kisen Japan,SHIPOFFICE3,USER,15,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 4
+Managed Computers,Kambara Kisen Japan,SHIPOFFICE3,User,15,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 4
+Managed Computers,Kambara Kisen Japan,SHIPSOFFICE-2,SHIPS-OFFICE 2,5,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Kambara Kisen Japan,SHIPSOFFICE-PC1,SHIPS OFFICE 1,7,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 2
+Managed Computers,Kambara Kisen Japan,SHIPSOFFICE-PC2,SHIPS OFFICE 2,20,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 17
+Managed Computers,Kambara Kisen Japan,SHIPSOFFICE1,SHIPS-OFFICE,7,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Kambara Kisen Japan,SHIPSOFFICECREW3,SHIPSOFFICE-CREW,3,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Kambara Kisen Singapore,BRIDGE-DESKTOP,Wilbert Saliot,3,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 1
+Managed Computers,Kambara Kisen Singapore,CAPTAIN,HP,8,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Kambara Kisen Singapore,CAPTAIN,PC,8,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Kambara Kisen Singapore,CAPTAIN,hp,8,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Kambara Kisen Singapore,CAPTAIN,pc,8,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Kambara Kisen Singapore,CHENG,hp,6,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Kambara Kisen Singapore,CHIEFENGINEER,PC,6,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Kambara Kisen Singapore,ENGINE,PC,16,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 10
+Managed Computers,Kambara Kisen Singapore,ENGINE,pc,16,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 10
+Managed Computers,Kambara Kisen Singapore,EPHCOMMS,DPWH-BOHOL 2ND DEO,3,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Kambara Kisen Singapore,GRL8,kioskUser0,6,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 6
+Managed Computers,Kambara Kisen Singapore,SHIPSOFFICE1,hp,4,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Kambara Kisen Singapore,SHIPSOFFICE2,HP,8,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Kambara Kisen Singapore,SHIPSOFFICE2,hp,8,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Kambara Kisen Singapore,SHIPSOFFICE3,mm,6,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Kambara Kisen Singapore,VISITORS-PC,LADY BELLAMELIA,12,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Kambara Kisen Singapore,WHEELHOUSE1,pc,5,0,0,0,0,0,Yes,1,0,0,0,0,nan = 2; File Quarantined = 1; Blocked = 1
+Managed Computers,MX Bulk Ltd,BRIDGE,LENOVO,5,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,MX Bulk Ltd,BRIDGE,User,3,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,MX Bulk Ltd,CHARD,Richard,3,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,MX Bulk Ltd,CHART-PC,USER,27,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 2
+Managed Computers,MX Bulk Ltd,CHART-PC,User,27,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 2
+Managed Computers,MX Bulk Ltd,CHART-PC,User,27,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 2
+Managed Computers,MX Bulk Ltd,CHART-PC,User,27,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 2
+Managed Computers,MX Bulk Ltd,CHENG-PC,User,6,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,MX Bulk Ltd,CHENG-PC,User,6,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,MX Bulk Ltd,CHIEF-ENG-PC,pc,6,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,MX Bulk Ltd,CHIEFOFFICER,pc,5,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,MX Bulk Ltd,DESKTOP-AT3BCHH,User,2,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,MX Bulk Ltd,DESKTOP-Q3U2PDV,PC,20,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,MX Bulk Ltd,ECR,mm,6,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 1
+Managed Computers,MX Bulk Ltd,ECR-PC,User,100,0,0,0,0,0,Yes,3,0,0,0,0,File Quarantined = 71; Application Terminated = 6; Blocked = 3; nan = 2
+Managed Computers,MX Bulk Ltd,ECR-PC,User,100,0,0,0,0,0,Yes,3,0,0,0,0,File Quarantined = 71; Application Terminated = 6; Blocked = 3; nan = 2
+Managed Computers,MX Bulk Ltd,ECR-PC,User,100,0,0,0,0,0,Yes,3,0,0,0,0,File Quarantined = 71; Application Terminated = 6; Blocked = 3; nan = 2
+Managed Computers,MX Bulk Ltd,EMAIL-PC,USER,20,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,MX Bulk Ltd,EMAIL-PC,User,20,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,MX Bulk Ltd,EMAIL-PC,User,20,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,MX Bulk Ltd,MAIN-COMMUNICATION-PC,pc,11,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 2
+Managed Computers,MX Bulk Ltd,MASTER-PC,USER,22,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 5
+Managed Computers,MX Bulk Ltd,MASTER-PC,User,22,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 5
+Managed Computers,MX Bulk Ltd,MASTER-PC,User,22,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 5
+Managed Computers,MX Bulk Ltd,MASTER-PC,User,22,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 5
+Managed Computers,MX Bulk Ltd,MASTER-PC,mm,21,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,MX Bulk Ltd,NAVBACKUP-PC,HMC,11,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,MX Bulk Ltd,SHIP-OFFICE-PC,mm,5,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,MX Bulk Ltd,SHIPS-OFC2,User,1,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,MX Bulk Ltd,SHIPS-OFFICE1,User,15,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 5
+Managed Computers,MX Bulk Ltd,SHIPS-OFFICE1,User,15,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 5
+Managed Computers,MX Bulk Ltd,SHIPS-OFFICE2,User,4,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,MX Bulk Ltd,SHIPS-OFFICE2,User,4,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,MX Bulk Ltd,URM-STANDALONE,ADMIN,8,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 2; Application Terminated = 1
+Managed Computers,Midstar Shipping Fze,BRIDGE-PC,BRIDGE,7,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Midstar Shipping Fze,BRIDGE-PC,Bridge,7,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Midstar Shipping Fze,CAPTIAN,ADMINISTRATOR,8,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Midstar Shipping Fze,CAPTIAN,Administrator,8,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Midstar Shipping Fze,DESKTOP-2J6GFF9,BRIDGE,11,0,0,0,0,0,Yes,0,0,0,0,0,File to be renamed on reboot = 3; File Deleted = 2; File Quarantined = 1
+Managed Computers,Midstar Shipping Fze,DESKTOP-2J6GFF9,Bridge,11,0,0,0,0,0,Yes,0,0,0,0,0,File to be renamed on reboot = 3; File Deleted = 2; File Quarantined = 1
+Managed Computers,Midstar Shipping Fze,DESKTOP-BKCVRO7,USER1,7,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 2; File Quarantined = 1
+Managed Computers,Midstar Shipping Fze,DESKTOP-EFP4VME,ADMIN,5,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Midstar Shipping Fze,DESKTOP-EFP4VME,Admin,5,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Midstar Shipping Fze,ECR1,ECR,16,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 9; File Disinfected = 2
+Managed Computers,Midstar Shipping Fze,WINDOWS10,ADMINISTRATOR,4,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Midstar Shipping Fze,WINDOWS10,Administrator,4,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Mspl,BRIDGE,USER,848,0,0,0,0,0,Yes,6,0,0,0,0,Download Failed = 559; nan = 267; File Quarantined = 10; Blocked = 6; File to be renamed on reboot = 1
+Managed Computers,Mspl,BRIDGE,User,848,0,0,0,0,0,Yes,6,0,0,0,0,Download Failed = 559; nan = 267; File Quarantined = 10; Blocked = 6; File to be renamed on reboot = 1
+Managed Computers,Mspl,BRIDGE-1,Master,8,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 4
+Managed Computers,Mspl,BRIDGE-ADP,MASTE,8,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 2
+Managed Computers,Mspl,BRIDGE-ADP,maste,8,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 2
+Managed Computers,Mspl,BRIDGE-BACKUP,MASTE,8,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Mspl,BRIDGE-BACKUP,defaultuser100000,1,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Mspl,BRIDGE-BACKUP,maste,8,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Mspl,BRIDGE-EMAIL,Administrator,3,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Mspl,BRIDGE-PC,ADMINISTRATOR,10,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Mspl,BRIDGE-PC,Administrator,10,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Mspl,BRIDGE-PC,USER,3,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Mspl,BRIDGE-PC,user,3,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Mspl,CAPTAIN-OFFICE,MASTE,9,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 2; Application Terminated = 1
+Managed Computers,Mspl,CAPTAIN-OFFICE,maste,9,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 2; Application Terminated = 1
+Managed Computers,Mspl,CAPTAIN-PC,USER,20,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 2; Download Failed = 2
+Managed Computers,Mspl,CCR-PC,CCR,69,0,0,0,0,0,Yes,31,0,0,0,0,Blocked = 31; nan = 30; File Quarantined = 3
+Managed Computers,Mspl,CHENG,CE,15,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Mspl,CHENG-NEW,ADMINISTRATOR,7,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 2
+Managed Computers,Mspl,CHENG-NEW,Administrator,7,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 2
+Managed Computers,Mspl,COCO,ECR,9,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 3
+Managed Computers,Mspl,COMPUTER-MASTER,ACER,3,0,0,0,0,0,Yes,0,0,0,0,0,File to be deleted on reboot = 1; Application Terminated = 1
+Managed Computers,Mspl,COMPUTER-MASTER,acer,3,0,0,0,0,0,Yes,0,0,0,0,0,File to be deleted on reboot = 1; Application Terminated = 1
+Managed Computers,Mspl,DESKTOP-3J6P59E,HP,5,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Mspl,DESKTOP-3J6P59E,hp,5,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Mspl,ECR,BRIDGE,11,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 7
+Managed Computers,Mspl,ECR,Bridge,11,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 7
+Managed Computers,Mspl,ECR-1,ECR-1,190,0,0,0,0,0,Yes,104,0,0,0,0,Blocked = 104; nan = 68; Application Terminated = 11; Service Deleted = 2; File Quarantined = 1
+Managed Computers,Mspl,ECR-PC2,USER,433,0,0,0,0,0,Yes,0,0,0,0,0,Download Failed = 428; File Quarantined = 1
+Managed Computers,Mspl,ECR-PC2,User,433,0,0,0,0,0,Yes,0,0,0,0,0,Download Failed = 428; File Quarantined = 1
+Managed Computers,Mspl,MAIL-PC,user,9,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Mspl,OFFICE-CHIEF,CHIEFOFFICER,7,0,0,0,0,0,Yes,0,0,0,0,0,Service Deleted = 2; File Quarantined = 1
+Managed Computers,Mspl,OFFICE-CHIEF,ChiefOfficer,7,0,0,0,0,0,Yes,0,0,0,0,0,Service Deleted = 2; File Quarantined = 1
+Managed Computers,Mspl,SHIPS-OFFICE,SHIPS-OFFICE,12,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 6
+Managed Computers,Owner ABC,LAPTOP-PDBLQBNP,USER,8,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 3
+Managed Computers,Owner ABC,LAPTOP-PDBLQBNP,User,8,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 3
+Managed Computers,Owner ABC,LOADCAL5,Windows10,4,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,PRIMEROSE SHIPPING CO LTD,BRIDGE-PC,PC,12,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,PRIMEROSE SHIPPING CO LTD,BRIDGE-PC,pc,12,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,PRIMEROSE SHIPPING CO LTD,CAPTAIN-PC,PC,10,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 5
+Managed Computers,PRIMEROSE SHIPPING CO LTD,CAPTAIN-PC,pc,10,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 5
+Managed Computers,PRIMEROSE SHIPPING CO LTD,DESKTOP-9638PGO,CHENG,7,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 3
+Managed Computers,PRIMEROSE SHIPPING CO LTD,DESKTOP-9638PGO,cheng,7,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 3
+Managed Computers,PRIMEROSE SHIPPING CO LTD,DESKTOP-UDJOAV9,CONFERENCE ROOM PC,10,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,PRIMEROSE SHIPPING CO LTD,ECDIS-PC,PC,5,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,PRIMEROSE SHIPPING CO LTD,ECDIS-PC,pc,5,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,PRIMEROSE SHIPPING CO LTD,ECR-PC,PC,70,0,0,0,0,0,Yes,33,0,0,0,0,Blocked = 33; nan = 16; Application Terminated = 8; File Quarantined = 7
+Managed Computers,PRIMEROSE SHIPPING CO LTD,ECR-PC,pc,70,0,0,0,0,0,Yes,33,0,0,0,0,Blocked = 33; nan = 16; Application Terminated = 8; File Quarantined = 7
+Managed Computers,PRIMEROSE SHIPPING CO LTD,SHIP-OFFICE,pc,13,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 8
+Managed Computers,PRIMEROSE SHIPPING CO LTD,SHIPS-OFFICE-2-PC,JAMES,28,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,PRIMEROSE SHIPPING CO LTD,SHIPS-OFFICE-2-PC,james,28,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Poh Fang Singapore,DESKTOP-UF57V4I,ESCAN,13,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 2
+Managed Computers,Poh Fang Singapore,DESKTOP-UF57V4I,Escan,13,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 2
+Managed Computers,Testing EDR group,1ST-ENGINEER,1ST-ENGINEER,2,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,ACR-PC1NEW,dell,32,0,0,0,0,0,Yes,1,0,16,0,0,Quarantined = 16; Application Terminated = 5; Blocked = 1
+Managed Computers,Testing EDR group,ACR-PC7,DELL,9,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 5; Application Terminated = 3
+Managed Computers,Testing EDR group,ACR-PC7,dell,9,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 5; Application Terminated = 3
+Managed Computers,Testing EDR group,ADP,USER,2,0,0,0,0,0,Yes,1,0,0,0,0,Blocked = 1
+Managed Computers,Testing EDR group,BACKUP-CHARTPC,PC,7,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 1
+Managed Computers,Testing EDR group,BACKUP-CHARTPC,pc,7,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 1
+Managed Computers,Testing EDR group,BRIDGE,ORY,22,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 11
+Managed Computers,Testing EDR group,BRIDGE-1,VOYAGER,5,0,0,0,0,0,Yes,3,0,0,0,0,Blocked = 3
+Managed Computers,Testing EDR group,BRIDGE-1,Voyager,5,0,0,0,0,0,Yes,3,0,0,0,0,Blocked = 3
+Managed Computers,Testing EDR group,BRIDGE-2,user,3,0,0,0,0,0,Yes,0,0,0,0,0,ÎÞ¶¯×÷ = 3
+Managed Computers,Testing EDR group,BRIDGE-COMPUTER,hp6,23,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 14
+Managed Computers,Testing EDR group,BRIDGE-INDIANHARMONY,BRIDGE,28,0,0,0,0,0,Yes,0,0,13,0,0,Quarantined = 13; Application Terminated = 1
+Managed Computers,Testing EDR group,BRIDGE-PC,BRIDGE-PC,11,0,0,0,0,0,Yes,5,0,0,0,0,Blocked = 5; Application Terminated = 3
+Managed Computers,Testing EDR group,BRIDGE-PC,HP,38,0,0,0,0,0,Yes,13,0,0,0,0,Blocked = 13; Application Terminated = 7; File Quarantined = 2
+Managed Computers,Testing EDR group,BRIDGE-PC,USER,2163,0,0,0,0,0,Yes,2,0,0,0,0,File Quarantined = 2154; Application Terminated = 3; Blocked = 2
+Managed Computers,Testing EDR group,BRIDGE-PC,hp,38,0,0,0,0,0,Yes,13,0,0,0,0,Blocked = 13; Application Terminated = 7; File Quarantined = 2
+Managed Computers,Testing EDR group,BRIDGE-PC,hp,38,0,0,0,0,0,Yes,13,0,0,0,0,Blocked = 13; Application Terminated = 7; File Quarantined = 2
+Managed Computers,Testing EDR group,BRIDGE-PC,pc,7,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 5
+Managed Computers,Testing EDR group,BRIDGEPCMAIN,ERLYN1,22,0,0,0,0,0,Yes,12,0,0,0,0,Blocked = 12; Application Terminated = 7
+Managed Computers,Testing EDR group,Bridge,Bridge2,38,0,0,0,0,0,Yes,1,0,0,0,0,Application Terminated = 18; File Quarantined = 2; Blocked = 1
+Managed Computers,Testing EDR group,Bridge-Communication,COMMUNICATION,39,0,0,0,0,0,Yes,15,0,0,0,0,nan = 22; Blocked = 15
+Managed Computers,Testing EDR group,Bridge-Communication,communication,39,0,0,0,0,0,Yes,15,0,0,0,0,nan = 22; Blocked = 15
+Managed Computers,Testing EDR group,CAPCAB-PC,HP,19,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,CAPCAB-PC,hp,19,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,CAPTAIN-OFFICE,CAPTAIN,103,0,0,0,0,0,Yes,39,0,0,0,0,Application Terminated = 56; Blocked = 39; File Quarantined = 1; File Disinfected = 1
+Managed Computers,Testing EDR group,CAPTAIN-OFFICE,Captain,103,0,0,0,0,0,Yes,39,0,0,0,0,Application Terminated = 56; Blocked = 39; File Quarantined = 1; File Disinfected = 1
+Managed Computers,Testing EDR group,CAPTAIN-PC,EMAIL-PC,2,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Testing EDR group,CAPTAIN-PC,PC,8,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 3
+Managed Computers,Testing EDR group,CAPTAIN-PC,pc,8,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 3
+Managed Computers,Testing EDR group,CAPTPC01,mvconon01,19,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 5
+Managed Computers,Testing EDR group,CCR,ORY,2,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Testing EDR group,CCR-INDIANHARMONY,CCR,49,0,0,0,0,0,Yes,0,0,0,0,0,Service Deleted = 29; File Quarantined = 1
+Managed Computers,Testing EDR group,CCR-PC,PC,56,0,0,0,0,0,Yes,37,0,0,0,0,Blocked = 37; File Quarantined = 2
+Managed Computers,Testing EDR group,CE,LACON CE,15,0,0,0,0,0,Yes,1,0,0,0,0,Blocked = 1
+Managed Computers,Testing EDR group,CE-COMPUTER,hp4,3,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,CE-PC,CE-PC,33,0,0,0,0,0,Yes,11,0,1,0,0,Application Terminated = 14; Blocked = 11; File Quarantined = 2; Quarantined = 1
+Managed Computers,Testing EDR group,CE-PC,Dell,39,0,0,0,0,0,Yes,20,0,0,0,0,Blocked = 20
+Managed Computers,Testing EDR group,CE-PC,pc,24,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 20
+Managed Computers,Testing EDR group,CEO,ORY,2,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Testing EDR group,CHART-MAIN,CHART-MAIN,21,0,0,0,0,0,Yes,2,0,0,0,0,Application Terminated = 10; nan = 4; Blocked = 2
+Managed Computers,Testing EDR group,CHART-PC,BRIDGE-PC,79,0,0,0,0,0,Yes,4,0,0,0,0,File Quarantined = 66; Blocked = 4; Application Terminated = 1
+Managed Computers,Testing EDR group,CHART-PC,CHART-PC,54,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 30
+Managed Computers,Testing EDR group,CHART-PC,CHART-PC,54,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 30
+Managed Computers,Testing EDR group,CHART-PC,CHART-PC,54,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 30
+Managed Computers,Testing EDR group,CHART-PC,CHART-PC,54,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 30
+Managed Computers,Testing EDR group,CHART-PC,DELL,31,0,0,0,0,0,Yes,7,0,0,0,0,Application Terminated = 11; Service Deleted = 8; Blocked = 7
+Managed Computers,Testing EDR group,CHART-PC,MM,12,0,0,0,0,0,Yes,4,0,0,0,0,Blocked = 4
+Managed Computers,Testing EDR group,CHART-PC,PERSONALIZE,13,0,0,0,0,0,Yes,5,0,0,0,0,Blocked = 5; nan = 4; File Quarantined = 2; Application Terminated = 1
+Managed Computers,Testing EDR group,CHART-PC,Personalize,13,0,0,0,0,0,Yes,5,0,0,0,0,Blocked = 5; nan = 4; File Quarantined = 2; Application Terminated = 1
+Managed Computers,Testing EDR group,CHART-PC,mm,12,0,0,0,0,0,Yes,4,0,0,0,0,Blocked = 4
+Managed Computers,Testing EDR group,CHART-PC,pc,26,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 20
+Managed Computers,Testing EDR group,CHART-PC,pc,26,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 20
+Managed Computers,Testing EDR group,CHARTPC,UMMS,4,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 2
+Managed Computers,Testing EDR group,CHARTTABLE,mm,15,0,0,0,0,0,Yes,13,0,0,0,0,Blocked = 13
+Managed Computers,Testing EDR group,CHENG,CE,7,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,CHENG,ce,7,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,CHENG-INDIANHARMONY,CHENG,31,0,0,0,0,0,Yes,0,0,1,0,0,Quarantined = 1
+Managed Computers,Testing EDR group,CHENG-PC,CHENG-PC,29,0,0,0,0,0,Yes,2,0,0,0,0,File Quarantined = 11; Application Terminated = 2; Blocked = 2
+Managed Computers,Testing EDR group,CHENG-PC,CHENG-PC,29,0,0,0,0,0,Yes,2,0,0,0,0,File Quarantined = 11; Application Terminated = 2; Blocked = 2
+Managed Computers,Testing EDR group,CHENG-PC,CHENG-PC,29,0,0,0,0,0,Yes,2,0,0,0,0,File Quarantined = 11; Application Terminated = 2; Blocked = 2
+Managed Computers,Testing EDR group,CHENG-PC,CHIEF ENGINEER,6,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,CHENG-PC,MASTER-PC,14,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,CHENG-PC,PC,12,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 11
+Managed Computers,Testing EDR group,CHENG-PC,THE HARMONY,3,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,CHENG-PC,USER,49,0,0,0,0,0,Yes,34,0,0,0,0,Blocked = 34
+Managed Computers,Testing EDR group,CHENGPC,CHENG-PC,18,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 1
+Managed Computers,Testing EDR group,CHENGPC,Cheng-PC,18,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 1
+Managed Computers,Testing EDR group,CHIEF-ENGINEER,CHIEF-ENGINEER,6,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,CHIEF-OFFICER,CHIEF-OFFICER,2,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,CHIEFENG-PC,OFFICE,65,0,0,0,0,0,Yes,37,0,0,0,0,Blocked = 37; nan = 20; File Quarantined = 5; Application Terminated = 1
+Managed Computers,Testing EDR group,CHIEFENG-PC,office,65,0,0,0,0,0,Yes,37,0,0,0,0,Blocked = 37; nan = 20; File Quarantined = 5; Application Terminated = 1
+Managed Computers,Testing EDR group,CHIEFENGINEER,UMMS,8,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 2
+Managed Computers,Testing EDR group,CHIEFENGINEER,mm,11,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,CHIEFOFFICER,mm,36,0,0,0,0,0,Yes,0,0,0,0,0,Download Failed = 30
+Managed Computers,Testing EDR group,CHINAMI-05LAC66,ADMINISTRATOR,8,0,0,0,0,0,Yes,2,0,0,0,0,Application Terminated = 5; Blocked = 2
+Managed Computers,Testing EDR group,CHINAMI-LVD7HS6,ADMINISTRATOR,7,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 1
+Managed Computers,Testing EDR group,CHINAMI-LVD7HS6,Administrator,7,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 1
+Managed Computers,Testing EDR group,CHOFF,dell,3,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,CONON-COMMPC,USER,43,0,0,0,0,0,Yes,13,0,21,0,0,Quarantined = 21; Blocked = 13; Application Terminated = 3
+Managed Computers,Testing EDR group,CONON-COMMPC,user,43,0,0,0,0,0,Yes,13,0,21,0,0,Quarantined = 21; Blocked = 13; Application Terminated = 3
+Managed Computers,Testing EDR group,CONON01,USER,21,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Testing EDR group,CONON01,user,21,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Testing EDR group,CONON02,USER,77,0,0,0,0,0,Yes,2,0,0,0,0,Application Terminated = 41; File Quarantined = 13; Blocked = 2
+Managed Computers,Testing EDR group,CONON02,user,77,0,0,0,0,0,Yes,2,0,0,0,0,Application Terminated = 41; File Quarantined = 13; Blocked = 2
+Managed Computers,Testing EDR group,CONON03,user,3,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,CONON04,USER,27,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 20
+Managed Computers,Testing EDR group,CONON04,user,27,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 20
+Managed Computers,Testing EDR group,CREW,PORTAL,6,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 3; File Quarantined = 1
+Managed Computers,Testing EDR group,CREW,Portal,6,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 3; File Quarantined = 1
+Managed Computers,Testing EDR group,CREW-PC,DELL,9,0,0,0,0,0,Yes,8,0,0,0,0,Blocked = 8
+Managed Computers,Testing EDR group,CREW-PC,USER,3,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,CREW-PC,User,3,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,DESKTOP-00PBD1L,pc,15,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 8; Application Terminated = 1; File Deleted = 1
+Managed Computers,Testing EDR group,DESKTOP-1LIR5A1,DTPADMIN,24,0,0,0,0,0,Yes,18,0,0,0,0,Blocked = 18; Exe Download Blocked = 2
+Managed Computers,Testing EDR group,DESKTOP-5V91PSJ,hp7,12,0,0,0,0,0,Yes,0,0,0,0,0,Exe Download Blocked = 5
+Managed Computers,Testing EDR group,DESKTOP-BR9DKGC,ADMINISTRATOR,19,0,0,0,0,0,Yes,5,0,0,0,0,File Quarantined = 8; Blocked = 5; Application Terminated = 1
+Managed Computers,Testing EDR group,DESKTOP-BR9DKGC,Administrator,19,0,0,0,0,0,Yes,5,0,0,0,0,File Quarantined = 8; Blocked = 5; Application Terminated = 1
+Managed Computers,Testing EDR group,DESKTOP-CAPT,HP,3,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,DESKTOP-CAPT,hp,3,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,DESKTOP-CE,HP,8,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 5
+Managed Computers,Testing EDR group,DESKTOP-CE,hp,8,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 5
+Managed Computers,Testing EDR group,DESKTOP-COOC229,OWNER,117,0,0,0,0,0,Yes,1,0,5,0,0,Application Terminated = 82; nan = 16; Quarantined = 5; File Quarantined = 2; Blocked = 1
+Managed Computers,Testing EDR group,DESKTOP-COOC229,Owner,117,0,0,0,0,0,Yes,1,0,5,0,0,Application Terminated = 82; nan = 16; Quarantined = 5; File Quarantined = 2; Blocked = 1
+Managed Computers,Testing EDR group,DESKTOP-ECR,HP,16,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 8
+Managed Computers,Testing EDR group,DESKTOP-ECR,hp,16,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 8
+Managed Computers,Testing EDR group,DESKTOP-EMAIL,hp,28,0,0,0,0,0,Yes,0,0,19,0,0,Quarantined = 19; Application Terminated = 5
+Managed Computers,Testing EDR group,DESKTOP-ERF6M9B,hp2,53,0,0,0,0,0,Yes,51,0,0,0,0,Blocked = 51
+Managed Computers,Testing EDR group,DESKTOP-HGAFS3N,Ch Eng Deniz,5,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,DESKTOP-HJ2A826,BRIDGE,31,0,0,0,0,0,Yes,1,0,7,0,0,Application Terminated = 13; Quarantined = 7; Blocked = 1
+Managed Computers,Testing EDR group,DESKTOP-I76AJ96,COREWISE OL,4,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,DESKTOP-JU3IG9L,CCR PC2,10,0,0,0,0,0,Yes,5,0,0,0,0,Blocked = 5; File Quarantined = 3
+Managed Computers,Testing EDR group,DESKTOP-JVFU81I,ADMIN,121,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 72; File Deleted = 16; Access Denied = 12; Application Terminated = 11
+Managed Computers,Testing EDR group,DESKTOP-JVFU81I,Admin,121,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 72; File Deleted = 16; Access Denied = 12; Application Terminated = 11
+Managed Computers,Testing EDR group,DESKTOP-KGNO5Q6,hp1,7,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 1
+Managed Computers,Testing EDR group,DESKTOP-KVICE2N,C.Engr -PC,11,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,DESKTOP-LHDKD83,hp5,6,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 1
+Managed Computers,Testing EDR group,DESKTOP-MOKHL76,ECR,20,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 15
+Managed Computers,Testing EDR group,DESKTOP-QBH9GEM,HP,14,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 7
+Managed Computers,Testing EDR group,DESKTOP-QBH9GEM,hp,14,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 7
+Managed Computers,Testing EDR group,DESKTOP-QBH9GEM,hp,14,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 7
+Managed Computers,Testing EDR group,DESKTOP-SHPOFF1,HP,7,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,DESKTOP-SHPOFF1,hp,7,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,DESKTOP-SHPOFF2,HP,8,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 7
+Managed Computers,Testing EDR group,DESKTOP-SHPOFF2,hp,8,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 7
+Managed Computers,Testing EDR group,DESKTOP-T2NOEQP,HP,13,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 4
+Managed Computers,Testing EDR group,DESKTOP-T2NOEQP,HP,13,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 4
+Managed Computers,Testing EDR group,DESKTOP-TQA0NUP,HP,20,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Testing EDR group,DESKTOP-UAPLM21,USER,18,0,0,0,0,0,Yes,7,0,0,0,0,Blocked = 7; Application Terminated = 4
+Managed Computers,Testing EDR group,DESKTOP-UAPLM21,user,18,0,0,0,0,0,Yes,7,0,0,0,0,Blocked = 7; Application Terminated = 4
+Managed Computers,Testing EDR group,DNZ-2307-ECRPC2,TKB-2307,17,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,DPB-20230729YMP9,USER,14,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 7; Application Terminated = 2
+Managed Computers,Testing EDR group,E-PC,ENGINE,18,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 14
+Managed Computers,Testing EDR group,ECR,MM,13,0,0,0,0,0,Yes,0,0,1,0,0,File Quarantined = 4; Application Terminated = 4; Quarantined = 1
+Managed Computers,Testing EDR group,ECR,ORY,121,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 120
+Managed Computers,Testing EDR group,ECR,USER,11,0,0,0,0,0,Yes,3,0,0,0,0,Blocked = 3
+Managed Computers,Testing EDR group,ECR,mm,13,0,0,0,0,0,Yes,0,0,1,0,0,File Quarantined = 4; Application Terminated = 4; Quarantined = 1
+Managed Computers,Testing EDR group,ECR-1,HP,40,0,0,0,0,0,Yes,34,0,0,0,0,Blocked = 34
+Managed Computers,Testing EDR group,ECR-1,user,5,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 1
+Managed Computers,Testing EDR group,ECR-PC,BRIDGE-PC,11,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 5
+Managed Computers,Testing EDR group,ECR-PC,DELL,45,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 38; File Quarantined = 2
+Managed Computers,Testing EDR group,ECR-PC,Dell,45,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 38; File Quarantined = 2
+Managed Computers,Testing EDR group,ECR-PC,ECR,11,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,ECR-PC,ECR-PC,462,0,0,0,0,0,Yes,22,0,0,0,0,File Quarantined = 380; Blocked = 22; Application Terminated = 16
+Managed Computers,Testing EDR group,ECR-PC,ECR-PC,462,0,0,0,0,0,Yes,22,0,0,0,0,File Quarantined = 380; Blocked = 22; Application Terminated = 16
+Managed Computers,Testing EDR group,ECR-PC,ECR-PC,462,0,0,0,0,0,Yes,22,0,0,0,0,File Quarantined = 380; Blocked = 22; Application Terminated = 16
+Managed Computers,Testing EDR group,ECR-PC,ECR-PC,462,0,0,0,0,0,Yes,22,0,0,0,0,File Quarantined = 380; Blocked = 22; Application Terminated = 16
+Managed Computers,Testing EDR group,ECR-PC,ECR-PC,462,0,0,0,0,0,Yes,22,0,0,0,0,File Quarantined = 380; Blocked = 22; Application Terminated = 16
+Managed Computers,Testing EDR group,ECR-PC,ECR-PC,462,0,0,0,0,0,Yes,22,0,0,0,0,File Quarantined = 380; Blocked = 22; Application Terminated = 16
+Managed Computers,Testing EDR group,ECR-PC,PC,58,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 41; Tegevust pole = 6; File Quarantined = 1
+Managed Computers,Testing EDR group,ECR-PC,PC,58,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 41; Tegevust pole = 6; File Quarantined = 1
+Managed Computers,Testing EDR group,ECR-PC,User,1,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,ECR-PC,pc,58,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 41; Tegevust pole = 6; File Quarantined = 1
+Managed Computers,Testing EDR group,ECR-PC,pc,58,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 41; Tegevust pole = 6; File Quarantined = 1
+Managed Computers,Testing EDR group,ECR-PC,pc,58,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 41; Tegevust pole = 6; File Quarantined = 1
+Managed Computers,Testing EDR group,ECR-PC2,DELL,1,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 1
+Managed Computers,Testing EDR group,ECR-PC2,USER,27,0,0,0,0,0,Yes,6,0,0,0,0,Application Terminated = 8; Blocked = 6
+Managed Computers,Testing EDR group,ECRPC,ECR PC,54,0,0,0,0,0,Yes,4,0,0,0,0,Application Terminated = 38; Blocked = 4; nan = 2
+Managed Computers,Testing EDR group,ECRPCNEW,ECR 2,13,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 5; Application Terminated = 3
+Managed Computers,Testing EDR group,EMAIL-COMPUTER,hp3,36,0,0,0,0,0,Yes,0,0,20,0,0,Quarantined = 20; Application Terminated = 3
+Managed Computers,Testing EDR group,EMAIL-PC,EMAIL-PC,728,0,0,0,0,0,Yes,386,0,103,0,0,Blocked = 386; Application Terminated = 173; Quarantined = 103; File Quarantined = 12; Exe Download Blocked = 4
+Managed Computers,Testing EDR group,EMAIL-PC,EMAIL-PC,728,0,0,0,0,0,Yes,386,0,103,0,0,Blocked = 386; Application Terminated = 173; Quarantined = 103; File Quarantined = 12; Exe Download Blocked = 4
+Managed Computers,Testing EDR group,EMAIL-PC,EMAIL-PC,728,0,0,0,0,0,Yes,386,0,103,0,0,Blocked = 386; Application Terminated = 173; Quarantined = 103; File Quarantined = 12; Exe Download Blocked = 4
+Managed Computers,Testing EDR group,EMAIL-PC,EMAIL-PC,728,0,0,0,0,0,Yes,386,0,103,0,0,Blocked = 386; Application Terminated = 173; Quarantined = 103; File Quarantined = 12; Exe Download Blocked = 4
+Managed Computers,Testing EDR group,EMAIL-PC,EMAIL-PC,728,0,0,0,0,0,Yes,386,0,103,0,0,Blocked = 386; Application Terminated = 173; Quarantined = 103; File Quarantined = 12; Exe Download Blocked = 4
+Managed Computers,Testing EDR group,EMAIL-PC,EMAIL-PC,728,0,0,0,0,0,Yes,386,0,103,0,0,Blocked = 386; Application Terminated = 173; Quarantined = 103; File Quarantined = 12; Exe Download Blocked = 4
+Managed Computers,Testing EDR group,EMAIL-PC,MM,117,0,0,0,0,0,Yes,85,0,8,0,0,Blocked = 85; Application Terminated = 14; Quarantined = 8; File Quarantined = 1
+Managed Computers,Testing EDR group,EMAIL-PC,PC,22,0,0,0,0,0,Yes,0,0,15,0,0,Quarantined = 15; Application Terminated = 5; File Quarantined = 1
+Managed Computers,Testing EDR group,EMAIL-PC,USER,53,0,0,0,0,0,Yes,0,0,4,0,0,Application Terminated = 20; Quarantined = 4
+Managed Computers,Testing EDR group,EMAIL-PC,User,53,0,0,0,0,0,Yes,0,0,4,0,0,Application Terminated = 20; Quarantined = 4
+Managed Computers,Testing EDR group,EMAIL-PC,User,53,0,0,0,0,0,Yes,0,0,4,0,0,Application Terminated = 20; Quarantined = 4
+Managed Computers,Testing EDR group,EMAIL-PC,dell,2,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,EMAIL-PC,mm,117,0,0,0,0,0,Yes,85,0,8,0,0,Blocked = 85; Application Terminated = 14; Quarantined = 8; File Quarantined = 1
+Managed Computers,Testing EDR group,EMAIL-PC,pc,22,0,0,0,0,0,Yes,0,0,15,0,0,Quarantined = 15; Application Terminated = 5; File Quarantined = 1
+Managed Computers,Testing EDR group,EMAILPC,Erlyn,127,0,0,0,0,0,Yes,35,0,16,0,0,Blocked = 35; Service Deleted = 33; Application Terminated = 19; File Quarantined = 17; Quarantined = 16
+Managed Computers,Testing EDR group,ENGINE,ENGINE 2,6,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 5
+Managed Computers,Testing EDR group,ENGINE-PC,ENGINE-PC,29,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 28
+Managed Computers,Testing EDR group,ENGINE-RM-PC2,USER,25,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,ENGINE-RM-PC2,user,25,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,ENGINEROOM-PC,ENGINEROOM,7,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,ENGINEROOM-PC,Engineroom,7,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,EOFFICE-PC,pc,949,0,0,0,0,0,Yes,381,0,0,0,0,nan = 428; Blocked = 381; File Quarantined = 128; Application Terminated = 7
+Managed Computers,Testing EDR group,EngineControlRoom,MM,15,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 8
+Managed Computers,Testing EDR group,EngineControlRoom,mm,15,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 8
+Managed Computers,Testing EDR group,GM0PTNAT,USER,54,0,0,0,0,0,Yes,1,0,0,0,0,Application Terminated = 43; Blocked = 1
+Managed Computers,Testing EDR group,GM0PTNAT,User,54,0,0,0,0,0,Yes,1,0,0,0,0,Application Terminated = 43; Blocked = 1
+Managed Computers,Testing EDR group,HPCOMPAQ6710B,CONON,29,0,0,0,0,0,Yes,5,0,0,0,0,Application Terminated = 18; Blocked = 5; nan = 2; File Quarantined = 1
+Managed Computers,Testing EDR group,LBM,LADYB,94,0,0,0,0,0,Yes,84,0,0,0,0,Blocked = 84; File Quarantined = 3; Application Terminated = 2
+Managed Computers,Testing EDR group,LBM,ladyb,94,0,0,0,0,0,Yes,84,0,0,0,0,Blocked = 84; File Quarantined = 3; Application Terminated = 2
+Managed Computers,Testing EDR group,LOADPC1,LOADPC1,4,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,MAIN-EMAIL-PC,DELL,1,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,MASTER,User,5,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,MASTER-CABINE,ADMIN,18,0,0,0,0,0,Yes,4,0,0,0,0,Blocked = 4
+Managed Computers,Testing EDR group,MASTER-CABINE,Admin,18,0,0,0,0,0,Yes,4,0,0,0,0,Blocked = 4
+Managed Computers,Testing EDR group,MASTER-PC,ACRUX AMELIA,1,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,MASTER-PC,Lenovo,23,0,0,0,0,0,Yes,1,0,13,0,0,Quarantined = 13; Blocked = 1
+Managed Computers,Testing EDR group,MASTER-PC,MASTER - LFC,27,0,0,0,0,0,Yes,0,0,11,0,0,Quarantined = 11
+Managed Computers,Testing EDR group,MASTER-PC,MASTER-PC,99,0,0,0,0,0,Yes,10,0,65,0,0,Quarantined = 65; Blocked = 10; File Quarantined = 6; Application Terminated = 1
+Managed Computers,Testing EDR group,MASTER-PC,MASTER-PC,99,0,0,0,0,0,Yes,10,0,65,0,0,Quarantined = 65; Blocked = 10; File Quarantined = 6; Application Terminated = 1
+Managed Computers,Testing EDR group,MASTER-PC,MASTER-PC,99,0,0,0,0,0,Yes,10,0,65,0,0,Quarantined = 65; Blocked = 10; File Quarantined = 6; Application Terminated = 1
+Managed Computers,Testing EDR group,MASTER-PC,Master-PC,99,0,0,0,0,0,Yes,10,0,65,0,0,Quarantined = 65; Blocked = 10; File Quarantined = 6; Application Terminated = 1
+Managed Computers,Testing EDR group,MASTER-PC,OWNER,25,0,0,0,0,0,Yes,1,0,0,0,0,nan = 13; File Quarantined = 4; Application Terminated = 1; Blocked = 1
+Managed Computers,Testing EDR group,MASTER-PC,Owner,25,0,0,0,0,0,Yes,1,0,0,0,0,nan = 13; File Quarantined = 4; Application Terminated = 1; Blocked = 1
+Managed Computers,Testing EDR group,MASTER-PC,USER,79,0,0,0,0,0,Yes,0,0,31,0,0,Quarantined = 31; Application Terminated = 6; File Quarantined = 3
+Managed Computers,Testing EDR group,MASTER-PC,USER,79,0,0,0,0,0,Yes,0,0,31,0,0,Quarantined = 31; Application Terminated = 6; File Quarantined = 3
+Managed Computers,Testing EDR group,MASTER-PC,USER,79,0,0,0,0,0,Yes,0,0,31,0,0,Quarantined = 31; Application Terminated = 6; File Quarantined = 3
+Managed Computers,Testing EDR group,MASTER-PC,User,79,0,0,0,0,0,Yes,0,0,31,0,0,Quarantined = 31; Application Terminated = 6; File Quarantined = 3
+Managed Computers,Testing EDR group,MASTER-PC,User,79,0,0,0,0,0,Yes,0,0,31,0,0,Quarantined = 31; Application Terminated = 6; File Quarantined = 3
+Managed Computers,Testing EDR group,MASTER-PC,User,79,0,0,0,0,0,Yes,0,0,31,0,0,Quarantined = 31; Application Terminated = 6; File Quarantined = 3
+Managed Computers,Testing EDR group,MASTER-PC,User,79,0,0,0,0,0,Yes,0,0,31,0,0,Quarantined = 31; Application Terminated = 6; File Quarantined = 3
+Managed Computers,Testing EDR group,MASTER-PC,master,31,0,0,0,0,0,Yes,0,0,6,0,0,Application Terminated = 18; Quarantined = 6
+Managed Computers,Testing EDR group,MASTERPC,USER,14,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,MASTERPC,user,14,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,MINISERVER,PHOENIX,22,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 11
+Managed Computers,Testing EDR group,MINISERVER,Phoenix,22,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 11
+Managed Computers,Testing EDR group,MSO,ORY,1,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,MSO-INDIANHARMONY,MSO,57,0,0,0,0,0,Yes,0,0,0,0,0,Service Deleted = 38
+Managed Computers,Testing EDR group,MVNAVIGATIONOL,NAVIG,21,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 17
+Managed Computers,Testing EDR group,MVNAVIGATIONOL,navig,21,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 17
+Managed Computers,Testing EDR group,Main-communication,ACER,44,0,0,0,0,0,Yes,1,0,3,0,0,Application Terminated = 32; Quarantined = 3; Blocked = 1
+Managed Computers,Testing EDR group,OFFICE-PC,OFFICE-PC,6,0,0,0,0,0,Yes,4,0,0,0,0,Blocked = 4
+Managed Computers,Testing EDR group,OFFICE-PC1,OFFICE-PC1,11,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 2
+Managed Computers,Testing EDR group,OFFICE-PC1,User,16,0,0,0,0,0,Yes,8,0,0,0,0,Blocked = 8; nan = 7
+Managed Computers,Testing EDR group,OFFICE-PC2,OFFICE-PC2,9,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 4
+Managed Computers,Testing EDR group,OFFICE-PC3,DELL,3,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 3
+Managed Computers,Testing EDR group,PC-202002221047,ADMIN,6,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Testing EDR group,PC-202002221047,admin,6,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Testing EDR group,RADIOROOMPC,TKB-2309,33,0,0,0,0,0,Yes,9,0,0,0,0,Blocked = 9; Application Terminated = 4
+Managed Computers,Testing EDR group,RRM,ORY,8,0,0,0,0,0,Yes,0,0,5,0,0,Quarantined = 5; Application Terminated = 1
+Managed Computers,Testing EDR group,RRM-INDIANHARMONY,RRM,58,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 18; Service Deleted = 12; Application Terminated = 7
+Managed Computers,Testing EDR group,SHIPOFF-PC,ADMIN,2,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,SHIPOFF-PC,Admin,2,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,SHIPOFF1,LADY BELLAMELIA 2,1,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,SHIPOFF1,MM,16,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 9
+Managed Computers,Testing EDR group,SHIPOFF1,mm,16,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 9
+Managed Computers,Testing EDR group,SHIPOFF2,MM,7,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 1
+Managed Computers,Testing EDR group,SHIPOFF2,mm,7,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 1
+Managed Computers,Testing EDR group,SHIPOFFICE-PC,DELL,13,0,0,0,0,0,Yes,1,0,0,0,0,File Quarantined = 4; nan = 2; Blocked = 1
+Managed Computers,Testing EDR group,SHIPOFFICE-PC,Dell,13,0,0,0,0,0,Yes,1,0,0,0,0,File Quarantined = 4; nan = 2; Blocked = 1
+Managed Computers,Testing EDR group,SHIPOFFICE-PC,PC,12,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 3; Application Terminated = 2
+Managed Computers,Testing EDR group,SHIPOFFICE-PC,pc,12,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 3; Application Terminated = 2
+Managed Computers,Testing EDR group,SHIPS-OFC,HP,16,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,SHIPS-OFF1,Administrator,20,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,SHIPS-OFFICE,SHIPS-OFFICE,42,0,0,0,0,0,Yes,28,0,0,0,0,Blocked = 28; Application Terminated = 2
+Managed Computers,Testing EDR group,SHIPS-OFFICE,SHIPS-OFFICE,42,0,0,0,0,0,Yes,28,0,0,0,0,Blocked = 28; Application Terminated = 2
+Managed Computers,Testing EDR group,SHIPS-OFFICE,SHIPS-OFFICE,42,0,0,0,0,0,Yes,28,0,0,0,0,Blocked = 28; Application Terminated = 2
+Managed Computers,Testing EDR group,SHIPSOFC,user,35,0,0,0,0,0,Yes,5,0,0,0,0,Blocked = 5; File Quarantined = 4; Application Terminated = 3
+Managed Computers,Testing EDR group,SHIPSOFC1,CREW,16,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 3; Application Terminated = 3
+Managed Computers,Testing EDR group,SHIPSOFCLOAD-PC,Loadmaster,1571,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 1562
+Managed Computers,Testing EDR group,SHIPSOFF-PC,Crew,9,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,SHIPSOFFICE-PC1,PC,12,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 4
+Managed Computers,Testing EDR group,SHIPSOFFICE-PC1,SHIPSOFFICE-PC1,4,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 3
+Managed Computers,Testing EDR group,SHIPSOFFICE-PC1,pc,12,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 4
+Managed Computers,Testing EDR group,SHIPSOFFICE-PC2,PC,4,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Testing EDR group,SHIPSOFFICE-PC2,SHIPSOFFICE-PC2,5,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,SHIPSOFFICE-PC2,USER,20,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,SHIPSOFFICE-PC2,pc,4,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Testing EDR group,SHIPSOFFICE-PC2,user,20,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,SHIPSOFFICE1,mm,10,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Testing EDR group,SHIPSOFFICEPC2,USER,106,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 103; Application Terminated = 1
+Managed Computers,Testing EDR group,SHIPSOFFICEPC2,User,106,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 103; Application Terminated = 1
+Managed Computers,Testing EDR group,SHIPSOFFICEPC3,USER,1537,0,0,0,0,0,Yes,919,0,0,0,0,Blocked = 919; nan = 480; File Quarantined = 121; Application Terminated = 12
+Managed Computers,Testing EDR group,SHIPSOFFICEPC3,User,1537,0,0,0,0,0,Yes,919,0,0,0,0,Blocked = 919; nan = 480; File Quarantined = 121; Application Terminated = 12
+Managed Computers,Testing EDR group,SHO,ORY,32,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 26; File Deleted = 4; Application Terminated = 1
+Managed Computers,Testing EDR group,SHO-INDIANHARMONY,ADMINISTRATOR,73,0,0,0,0,0,Yes,0,0,0,0,0,Service Deleted = 51
+Managed Computers,Testing EDR group,TESTPC,vessel,31,0,0,0,0,0,Yes,21,0,4,0,0,Blocked = 21; Quarantined = 4
+Managed Computers,Testing EDR group,TKB-2306,TKB-2306,127,0,0,0,0,0,Yes,106,0,0,0,0,Blocked = 106; Application Terminated = 4
+Managed Computers,Testing EDR group,TRAINING-PC,USER,26,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Testing EDR group,TRAINING-PC,user,26,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Westport Maritime LLC,BRIDGEPC,HP,1,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 1
+Managed Computers,Westport Maritime LLC,CHENGPC,CH ENGR,1,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Westport Maritime LLC,DESKTOP-VSF7Q79,HP,9,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 7
+Managed Computers,Westport Maritime LLC,DESKTOP-VSF7Q79,hp,9,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 7
+Managed Computers,Westport Maritime LLC,ECR-PC,ECR,1,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 1
+Managed Computers,Westport Maritime LLC,MAINCHARTPC,CHART-MAIN,3,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wilson International Trading Pte Lt,AM02,admin,2,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 1
+Managed Computers,Wilson International Trading Pte Lt,AMOS05-B,LECOO,14,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 3
+Managed Computers,Wilson International Trading Pte Lt,AMOS05-B,lecoo,14,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 3
+Managed Computers,Wilson International Trading Pte Lt,AMOS07-B,LECOO,54,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 35
+Managed Computers,Wilson International Trading Pte Lt,AMOS07-B,lecoo,54,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 35
+Managed Computers,Wilson International Trading Pte Lt,BACKUP-ADP,BackUp Adp,20,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wilson International Trading Pte Lt,BRIDGE-PC,Main ADP,13,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wilson International Trading Pte Lt,CHENG-PC,Cheng PC,6,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wilson International Trading Pte Lt,DESKTOP-74NGC39,Crew,23,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 22
+Managed Computers,Wilson International Trading Pte Lt,DESKTOP-JJS4J83,Ship crew,11,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wilson International Trading Pte Lt,DESKTOP-LP43IMA,ECR,149,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 126
+Managed Computers,Wilson International Trading Pte Lt,DESKTOP-RF7HDGH,AM OCEAN SILVER,13,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wilson International Trading Pte Lt,ECR2,HP,3,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wilson International Trading Pte Lt,EMAIL-PC,Email-PC,6,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wilson International Trading Pte Lt,MAIN-ADP,MAIN ADP,2,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 1
+Managed Computers,Wilson International Trading Pte Lt,MASTER-PC,Master-PC,18,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,BRIDGE,USER,2,0,0,0,0,0,Yes,0,0,0,0,0,Service Deleted = 2
+Managed Computers,Wisdom Marine Lines Sa,BRIDGE-COMMONPC,Sakizaya Hero,17,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 10; File Quarantined = 3
+Managed Computers,Wisdom Marine Lines Sa,BRIDGE-LAPTOP,pc,2,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Wisdom Marine Lines Sa,BRIDGE-NEWPC,ADMIN,7,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 3
+Managed Computers,Wisdom Marine Lines Sa,BRIDGE-PC1,USER,3,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,BRIDGE-PC2,USER,10,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,CCR-2,CCR-2,2,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 1
+Managed Computers,Wisdom Marine Lines Sa,CE-PC,Chief Engineer,26,0,0,0,0,0,Yes,2,0,0,0,0,Application Terminated = 10; Blocked = 2
+Managed Computers,Wisdom Marine Lines Sa,CE-PC,Chief Engineer,26,0,0,0,0,0,Yes,2,0,0,0,0,Application Terminated = 10; Blocked = 2
+Managed Computers,Wisdom Marine Lines Sa,CE-PC,amiti,1,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Wisdom Marine Lines Sa,CHART-BACKUP,PC,19,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 3
+Managed Computers,Wisdom Marine Lines Sa,CHART-BACKUP,PC,19,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 3
+Managed Computers,Wisdom Marine Lines Sa,CHART-BACKUP,mm,2,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,CHART-BACKUP,pc,19,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 3
+Managed Computers,Wisdom Marine Lines Sa,CHART-BACKUP,pc,19,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 3
+Managed Computers,Wisdom Marine Lines Sa,CHART-BACKUP,pma,3,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Wisdom Marine Lines Sa,CHART-BACKUP,touch,1,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,CHART-MAIN,CHART-MAIN,9,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 3; File Quarantined = 1
+Managed Computers,Wisdom Marine Lines Sa,CHART-MAIN,touch,1,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,CHART-PC,CHART-PC,3,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,CHART-PC,pc,1,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,CHART-PC1,ADMINISTRATOR,6,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,CHART-PC1,Administrator,6,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,CHENG-PC,ADMIN,8,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,CHENG-PC,Admin,8,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,CHENG-PC,CHENG-PC,7,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,CHENG-PC,CHENG-PC,7,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,CHENG-PC,touch,3,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,CHIEF-ENGR,PC,4,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,CHIEFENGRPC,PC,8,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,CHIEFENGRPC,pc,8,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,COMMUNICATION-PC,EMAIL-PC,5,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,DESKTOP-07GUVDH,HP,6,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 2
+Managed Computers,Wisdom Marine Lines Sa,DESKTOP-1UQP2GR,pc,3,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,DESKTOP-2IQFPO1,dell,1,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,DESKTOP-3PDNMEG,ECR-PC,20,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,DESKTOP-3PUA5H1,CHIEFMATE-PC,17,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,DESKTOP-41P79V4,PC,8,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 2
+Managed Computers,Wisdom Marine Lines Sa,DESKTOP-41P79V4,pc,8,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 2
+Managed Computers,Wisdom Marine Lines Sa,DESKTOP-61QEBTR,Ship-Office2,6,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,DESKTOP-6CSULC3,AMIS STAR,24,0,0,0,0,0,Yes,12,0,0,0,0,Blocked = 12; nan = 4; Application Terminated = 4
+Managed Computers,Wisdom Marine Lines Sa,DESKTOP-6QAAGEE,dell,9,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,DESKTOP-B35J0CU,DELL,122,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 116
+Managed Computers,Wisdom Marine Lines Sa,DESKTOP-CU8SP3O,SHIP OFFICE 1,24,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,DESKTOP-D85I5IU,USER,4,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 3
+Managed Computers,Wisdom Marine Lines Sa,DESKTOP-D85I5IU,User,4,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 3
+Managed Computers,Wisdom Marine Lines Sa,DESKTOP-E9Q7AQ1,CHART-PC,10,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,DESKTOP-GRH3IOF,OFFICER-PC,5,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 4
+Managed Computers,Wisdom Marine Lines Sa,DESKTOP-HKGE2TN,Admin-PC,373,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 373
+Managed Computers,Wisdom Marine Lines Sa,DESKTOP-IBC78KH,HP,10,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 1; File Quarantined = 1
+Managed Computers,Wisdom Marine Lines Sa,DESKTOP-MAP825S,ACER,9,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 3; Application Terminated = 2
+Managed Computers,Wisdom Marine Lines Sa,DESKTOP-MAP825S,acer,9,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 3; Application Terminated = 2
+Managed Computers,Wisdom Marine Lines Sa,DESKTOP-N46BFQ4,Ship Office 1,19,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,DESKTOP-S6OM5H8,TANHC,8,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,DESKTOP-S6OM5H8,TanHC,8,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,DESKTOP-SKQD3VL,HP,5,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,DESKTOP-U4PNBV9,User-Pc,2,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,DESKTOP-VKRMBR2,ADMINISTRATOR,14,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 8
+Managed Computers,Wisdom Marine Lines Sa,DESKTOP-VKRMBR2,Administrator,14,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 8
+Managed Computers,Wisdom Marine Lines Sa,ECR,USER,2979,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 2976
+Managed Computers,Wisdom Marine Lines Sa,ECR-PC,C-ENG,6,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 2
+Managed Computers,Wisdom Marine Lines Sa,ECR-PC,ECR BUNUN DYNASTY,12,0,0,0,0,0,Yes,1,0,0,0,0,Blocked = 1; File Quarantined = 1
+Managed Computers,Wisdom Marine Lines Sa,ECR-PC,ECR-PC,6,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,ECR-PC,ECR-PC,6,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,ECR-PC,MISHRA,4,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,ECR-PC,PC,8,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Wisdom Marine Lines Sa,ECR-PC,USER,10,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 2
+Managed Computers,Wisdom Marine Lines Sa,ECR-PC,mishra,4,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,ECR-PC,pc,8,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Wisdom Marine Lines Sa,ECR-PC2,Chief Engineer,7,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,ECR-PC2,ECR PC 1,14,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 7
+Managed Computers,Wisdom Marine Lines Sa,EMAIL-PC,EMAIL-PC,57,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 25
+Managed Computers,Wisdom Marine Lines Sa,EMAIL-PC,EMAIL-PC,57,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 25
+Managed Computers,Wisdom Marine Lines Sa,EMAIL-PC,EMAIL-PC,57,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 25
+Managed Computers,Wisdom Marine Lines Sa,EMAIL-PC,EMAIL-PC,57,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 25
+Managed Computers,Wisdom Marine Lines Sa,EMAIL-PC,EMAIL-PC,57,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 25
+Managed Computers,Wisdom Marine Lines Sa,EMAIL-PC,FUTUTEW,6,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Wisdom Marine Lines Sa,EMAIL-PC,MAILPC,3,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,EMAIL-PC,PC,43,0,0,0,0,0,Yes,5,0,0,0,0,Application Terminated = 20; Blocked = 5; File Quarantined = 4; nan = 4
+Managed Computers,Wisdom Marine Lines Sa,EMAIL-PC,User,3,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,EMAIL-PC,fututew,6,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Wisdom Marine Lines Sa,LAPTOP-JHBDEFI8,CHIEF ENGINEER PC,13,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,LOAD-CAL-PC,USER,5,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Wisdom Marine Lines Sa,LOADING-PC,LOADING-PC,4,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Wisdom Marine Lines Sa,MASTER-PC,2023,16,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 7
+Managed Computers,Wisdom Marine Lines Sa,MASTER-PC,HP,16,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 6; Application Terminated = 2
+Managed Computers,Wisdom Marine Lines Sa,MASTER-PC,MASTER CABIN PC,13,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 8
+Managed Computers,Wisdom Marine Lines Sa,MASTER-PC,MASTER-PC,21,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 2
+Managed Computers,Wisdom Marine Lines Sa,MASTER-PC,MASTER-PC,21,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 2
+Managed Computers,Wisdom Marine Lines Sa,MASTER-PC,MASTER-PC,21,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 2
+Managed Computers,Wisdom Marine Lines Sa,MASTER-PC,MASTER-PC,21,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 2
+Managed Computers,Wisdom Marine Lines Sa,MASTER-PC,PC,45,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 41
+Managed Computers,Wisdom Marine Lines Sa,MASTER-PC,USER,4,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Wisdom Marine Lines Sa,MASTER-PC,User,4,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Wisdom Marine Lines Sa,SHIPOFF-PC,User,43,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 34; Service Deleted = 5
+Managed Computers,Wisdom Marine Lines Sa,SHIPOFFICE,PC,7,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Wisdom Marine Lines Sa,SHIPOFFICE,pc,7,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Wisdom Marine Lines Sa,SHIPOFFICEPC1,WINDOWS,380,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 375
+Managed Computers,Wisdom Marine Lines Sa,SHIPS-OFFICE,SHIPS OFFICE,20,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 12
+Managed Computers,Wisdom Marine Lines Sa,SHIPS-OFFICE,SHIPS-OFFICE,4,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 4
+Managed Computers,Wisdom Marine Lines Sa,SHIPS-OFFICE1,TAO STAR,6,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 1
+Managed Computers,Wisdom Marine Lines Sa,SHIPS-OFFICE2,TOUCH,33,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 20; File Quarantined = 1
+Managed Computers,Wisdom Marine Lines Sa,SHIPS-OFFICE2,USER,6,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 4; File Deleted = 1
+Managed Computers,Wisdom Marine Lines Sa,SHIPS-OFFICE2,touch,33,0,0,0,0,0,Yes,0,0,0,0,0,Application Terminated = 20; File Quarantined = 1
+Managed Computers,Wisdom Marine Lines Sa,SHIPSOFFICE-PC,SAKIZAYA HERO,39,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 29; Access Denied. Unable to delete file = 2
+Managed Computers,Wisdom Marine Lines Sa,USER010,USER,162,0,0,0,0,0,Yes,0,0,0,0,0,Download Failed = 152; File Quarantined = 4
+Managed Computers,Wisdom Marine Lines Sa,USER051,USER,3,0,0,0,0,0,Yes,0,0,0,0,0,
+Managed Computers,Wisdom Marine Lines Sa,USER99,USER,8,0,0,0,0,0,Yes,0,0,0,0,0,File Quarantined = 2
+Managed Computers,testing-edr-group2,DESKTOP-K5LNGI5,OTNON,35,0,0,0,0,0,Yes,10,0,0,0,0,Blocked = 10; Exe Download Blocked = 9; Application Terminated = 8
+Managed Computers,testing-edr-group2,DESKTOP-K5LNGI5,otnon,35,0,0,0,0,0,Yes,10,0,0,0,0,Blocked = 10; Exe Download Blocked = 9; Application Terminated = 8
+Midstar Shipping Fze,Tulip,BRIDGE-PC,BRIDGE,0,23,1,0,0,0,No,0,0,0,0,0,
+Midstar Shipping Fze,Tulip,CAPTIAN,ADMINISTRATOR,0,62,1,0,0,0,No,0,0,0,0,0,
+Midstar Shipping Fze,Tulip,DESKTOP-2J6GFF9,BRIDGE,0,31,1,0,0,0,No,0,0,0,0,0,
+Midstar Shipping Fze,Tulip,DESKTOP-BKCVRO7,USER1,0,19,1,0,0,0,No,0,0,0,0,0,
+Midstar Shipping Fze,Tulip,DESKTOP-EFP4VME,Admin,0,38,1,0,0,0,No,0,0,0,0,0,
+Midstar Shipping Fze,Tulip,ECR1,ECR,0,23,1,0,0,0,No,0,0,0,0,0,
+Midstar Shipping Fze,Tulip,WINDOWS10,ADMINISTRATOR,0,33,1,0,0,0,No,0,0,0,0,0,
+Mspl,INDUS FORTUNE,BRIDGE-PC,USER,0,109,1,0,0,0,No,0,0,0,0,0,
+Mspl,INDUS FORTUNE,CCR-PC,CCR,0,105,1,0,0,0,No,0,0,0,0,0,
+Mspl,INDUS FORTUNE,COMPUTER-MASTER,ACER,0,31,1,0,0,0,No,0,0,0,0,0,
+Mspl,INDUS FORTUNE,ECR,BRIDGE,0,103,1,0,0,0,No,0,0,0,0,0,
+Mspl,INDUS FORTUNE,MAIL-PC,user,0,83,1,0,0,0,No,0,0,0,0,0,
+Mspl,INDUS PROSPERITY,BRIDGE,User,0,65,1,0,0,0,No,0,0,0,0,0,
+Mspl,INDUS PROSPERITY,BRIDGE-EMAIL,Administrator,0,70,1,0,0,0,No,0,0,0,0,0,
+Mspl,INDUS PROSPERITY,BRIDGE-PC,ADMINISTRATOR,0,37,1,0,0,0,No,0,0,0,0,0,
+Mspl,INDUS PROSPERITY,CAPTAIN-PC,USER,0,70,1,0,0,0,No,0,0,0,0,0,
+Mspl,INDUS PROSPERITY,CHENG-NEW,ADMINISTRATOR,0,92,1,0,0,0,No,0,0,0,0,0,
+Mspl,INDUS PROSPERITY,ECR-PC2,USER,0,34,1,0,0,0,No,0,0,0,0,0,
+Mspl,INDUS PROSPERITY,OFFICE-CHIEF,CHIEFOFFICER,0,26,1,0,0,0,No,0,0,0,0,0,
+Mspl,INDUS VICTORY,BRIDGE-1,Master,0,1,1,0,0,0,No,0,0,0,0,0,
+Mspl,INDUS VICTORY,BRIDGE-ADP,MASTE,0,29,1,0,0,0,No,0,0,0,0,0,
+Mspl,INDUS VICTORY,BRIDGE-BACKUP,maste,0,28,1,0,0,0,No,0,0,0,0,0,
+Mspl,INDUS VICTORY,CAPTAIN-OFFICE,maste,0,31,1,0,0,0,No,0,0,0,0,0,
+Mspl,INDUS VICTORY,CHENG,CE,0,37,1,0,0,0,No,0,0,0,0,0,
+Mspl,INDUS VICTORY,COCO,ECR,0,21,1,0,0,0,No,0,0,0,0,0,
+Mspl,INDUS VICTORY,DESKTOP-3J6P59E,HP,0,19,1,0,0,0,No,0,0,0,0,0,
+Mspl,INDUS VICTORY,ECR-1,ECR-1,0,38,1,0,0,0,No,0,0,0,0,0,
+Mspl,INDUS VICTORY,SHIPS-OFFICE,SHIPS-OFFICE,0,0,1,0,0,0,No,0,0,0,0,0,
+Owner ABC,Sakizaya Treasure,LAPTOP-PDBLQBNP,USER,0,35,1,0,0,0,No,0,0,0,0,0,
+Owner ABC,Sakizaya Treasure,LOADCAL5,Windows10,0,45,1,0,0,0,No,0,0,0,0,0,
+PRIMEROSE SHIPPING CO LTD,IONIAN SEA,BRIDGE-PC,PC,0,58,1,0,0,0,No,0,0,0,0,0,
+PRIMEROSE SHIPPING CO LTD,IONIAN SEA,CAPTAIN-PC,PC,0,5,1,0,0,0,No,0,0,0,0,0,
+PRIMEROSE SHIPPING CO LTD,IONIAN SEA,DESKTOP-9638PGO,CHENG,0,27,1,0,0,0,No,0,0,0,0,0,
+PRIMEROSE SHIPPING CO LTD,IONIAN SEA,DESKTOP-UDJOAV9,CONFERENCE ROOM PC,0,34,1,0,0,0,No,0,0,0,0,0,
+PRIMEROSE SHIPPING CO LTD,IONIAN SEA,ECDIS-PC,pc,0,58,1,0,0,0,No,0,0,0,0,0,
+PRIMEROSE SHIPPING CO LTD,IONIAN SEA,ECR-PC,PC,0,31,1,0,0,0,No,0,0,0,0,0,
+PRIMEROSE SHIPPING CO LTD,IONIAN SEA,SHIP-OFFICE,pc,0,6,1,0,0,0,No,0,0,0,0,0,
+PRIMEROSE SHIPPING CO LTD,IONIAN SEA,SHIPS-OFFICE-2-PC,james,0,29,1,0,0,0,No,0,0,0,0,0,
+Poh Fang Singapore,DELPHINUS,DESKTOP-UF57V4I,ESCAN,0,2,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ACRUX AMELIA,CHARTTABLE,mm,0,69,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ACRUX AMELIA,CHIEFENGINEER,mm,0,21,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ACRUX AMELIA,EngineControlRoom,mm,0,26,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ACRUX AMELIA,MASTER-PC,ACRUX AMELIA,0,3,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ACRUX AMELIA,RADIOSPACE,PC,0,4,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ACRUX AMELIA,SHIPSOFCAA3,acrux amelia,0,19,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ACRUX AMELIA,SHIPSOFFICE1,mm,0,6,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ACRUX AMELIA,SHIPSOFFICE2,mm,0,26,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,AGAMEMNON ll,BRIDGE-PC,pc,0,53,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,AGAMEMNON ll,CAPTAIN-PC,PC,0,36,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,AGAMEMNON ll,CE-PC,pc,0,32,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,AGAMEMNON ll,CHART-PC,pc,0,49,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,AGAMEMNON ll,ECR-PC,pc,0,31,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,AGAMEMNON ll,EOFFICE-PC,pc,0,26,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,AGAMEMNON ll,SHIPOFFICE-PC,PC,0,22,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,AM OCEAN PEARL,CHART-MAIN,CHART-MAIN,0,18,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,AM OCEAN PEARL,CHENG-PC,CHIEF ENGINEER,0,30,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,AM OCEAN PEARL,ECR-PC,BRIDGE-PC,0,15,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,AM OCEAN PEARL,EMAIL-PC,USER,0,25,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,AM OCEAN PEARL,GM0PTNAT,USER,0,23,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,AM OCEAN PEARL,MASTER-PC,USER,0,34,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,AM OCEAN PEARL,SHIPS-OFFICE,SHIPS-OFFICE,0,16,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,AMATERAS HARMONY,BRIDGE-COMPUTER,hp6,0,55,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,AMATERAS HARMONY,CE-COMPUTER,hp4,0,47,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,AMATERAS HARMONY,DESKTOP-5V91PSJ,hp7,0,51,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,AMATERAS HARMONY,DESKTOP-ERF6M9B,hp2,0,44,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,AMATERAS HARMONY,DESKTOP-KGNO5Q6,hp1,0,45,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,AMATERAS HARMONY,DESKTOP-LHDKD83,hp5,0,51,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,AMATERAS HARMONY,EMAIL-COMPUTER,hp3,0,60,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ASL CRYSTAL,ACR-PC1NEW,dell,0,35,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ASL CRYSTAL,ACR-PC7,dell,0,7,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ASL CRYSTAL,BRIDGE-PC,HP,0,8,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ASL CRYSTAL,CE-CABIN,HP,0,48,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ASL CRYSTAL,DESKTOP-QBH9GEM,hp,0,45,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ASL CRYSTAL,ECRPC,ECR PC,0,5,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ASL CRYSTAL,EMAIL-PC,HP,0,62,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ASL CRYSTAL,SHIPS-OFF1,Administrator,0,5,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ASL IRIS,CHART-PC,pc,0,39,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ASL IRIS,CHENG-PC,PC,0,24,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ASL IRIS,ECR-PC,PC,0,33,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ASL IRIS,EMAIL-PC,PC,0,46,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ASL IRIS,MASTER-PC,PC,0,19,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ASL IRIS,SHIPSOFFICE-PC1,PC,0,22,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ASL IRIS,SHIPSOFFICE-PC2,PC,0,40,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ASL ROSE,DESKTOP-CAPT,HP,0,57,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ASL ROSE,DESKTOP-CE,HP,0,58,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ASL ROSE,DESKTOP-ECR,HP,0,73,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ASL ROSE,DESKTOP-EMAIL,hp,0,69,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ASL ROSE,DESKTOP-QBH9GEM,HP,0,71,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ASL ROSE,DESKTOP-SHPOFF1,HP,0,55,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ASL ROSE,DESKTOP-SHPOFF2,HP,0,44,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,CASDA,CHARTPC,UMMS,0,28,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,CASDA,DESKTOP-COOC229,OWNER,0,64,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,CASDA,DESKTOP-KVICE2N,C.Engr -PC,0,17,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,CASDA,ECRPCNEW,ECR 2,0,15,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,CASDA,MASTER-PC,OWNER,0,51,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,CASDA,SHIPSOFFICEPC2,USER,0,51,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,CASDA,SHIPSOFFICEPC3,USER,0,5,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,CETUS CACHALOT,CAPTAIN-PC,EMAIL-PC,0,46,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,CETUS CACHALOT,CHART-PC,BRIDGE-PC,0,98,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,CETUS CACHALOT,CHENG-PC,MASTER-PC,0,41,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,CETUS CACHALOT,CHOFF,DELL,0,27,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,CETUS CACHALOT,ECR-PC,ECR,0,2,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,CETUS CACHALOT,EMAIL-PC,dell,0,2,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,CETUS CACHALOT,SHIPSOFF-PC,CREW,0,29,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Conon,CAPTPC01,mvconon01,0,3,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Conon,CONON-COMMPC,user,0,62,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Conon,CONON01,user,0,36,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Conon,CONON02,USER,0,38,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Conon,CONON03,user,0,42,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Conon,CONON04,user,0,43,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Conon,HPCOMPAQ6710B,CONON,0,2,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Corewise OL,DESKTOP-00PBD1L,pc,0,30,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Corewise OL,DESKTOP-I76AJ96,COREWISE OL,0,11,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Corewise OL,DESKTOP-T2NOEQP,HP,0,16,2,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Corewise OL,DESKTOP-T2NOEQP,HP,0,16,2,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Corewise OL,ECR-1,HP,0,1,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Corewise OL,ECR-PC,PC,0,2,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Corewise OL,EMAIL-PC,EMAIL-PC,0,73,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Corewise OL,MASTER-PC,MASTER-PC,0,4,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,DENIZ,DESKTOP-HGAFS3N,Ch Eng Deniz,0,33,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,DENIZ,DNZ-2307-ECRPC2,TKB-2307,0,23,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,DENIZ,E-PC,ENGINE,0,7,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,DENIZ,MASTER-PC,User,0,8,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,DENIZ,RADIOROOMPC,TKB-2309,0,63,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,DENIZ,TESTPC,vessel,0,73,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,DENIZ,TKB-2306,TKB-2306,0,39,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ELLAN Manx,1ST-ENGINEER,1ST-ENGINEER,0,14,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ELLAN Manx,CHART-PC,CHART-PC,0,42,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ELLAN Manx,CHENG-PC,CHENG-PC,0,23,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ELLAN Manx,CHIEF-OFFICER,CHIEF-OFFICER,0,21,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ELLAN Manx,EMAIL-PC,EMAIL-PC,0,25,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ELLAN Manx,ENGINE-PC,ENGINE-PC,0,17,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ELLAN Manx,MASTER-PC,MASTER-PC,0,6,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ELLAN Manx,OFFICE-PC,OFFICE-PC,0,7,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ERLYNE,BRIDGE-PC,hp,0,47,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ERLYNE,BRIDGEPCMAIN,ERLYN1,0,53,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ERLYNE,CAPCAB-PC,HP,0,43,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ERLYNE,CE-PC,Dell,0,35,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ERLYNE,CREW-PC,User,0,23,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ERLYNE,ECR-PC,ECR-PC,0,16,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ERLYNE,EMAILPC,Erlyn,0,34,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ERLYNE,SHIPSOFC,user,0,31,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,INDIAN HARMONY,BRIDGE-INDIANHARMONY,BRIDGE,0,7,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,INDIAN HARMONY,CCR-INDIANHARMONY,CCR,0,48,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,INDIAN HARMONY,CHENG-INDIANHARMONY,CHENG,0,34,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,INDIAN HARMONY,DESKTOP-MOKHL76,ECR,0,16,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,INDIAN HARMONY,MSO-INDIANHARMONY,MSO,0,33,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,INDIAN HARMONY,RRM-INDIANHARMONY,RRM,0,44,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,INDIAN HARMONY,SHO-INDIANHARMONY,ADMINISTRATOR,0,28,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,INDUS TRIUMPH,BRIDGE-1,VOYAGER,0,61,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,INDUS TRIUMPH,BRIDGE-2,user,0,17,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,INDUS TRIUMPH,Bridge-Communication,COMMUNICATION,0,30,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,INDUS TRIUMPH,CAPTAIN-OFFICE,Captain,0,48,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,INDUS TRIUMPH,CAPTAIN-PC,MASTER,0,12,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,INDUS TRIUMPH,CHENG,CE,0,20,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,INDUS TRIUMPH,ECR-1,user,0,29,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,INDUS TRIUMPH,SHIPOFF-PC,ADMIN,0,34,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,KATAGALAN CHAMPION,CHART-PC,CHART-PC,0,40,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,KATAGALAN CHAMPION,CHENG-PC,CHENG-PC,0,31,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,KATAGALAN CHAMPION,ECR-PC,ECR-PC,0,28,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,KATAGALAN CHAMPION,EMAIL-PC,EMAIL-PC,0,43,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,KATAGALAN CHAMPION,MASTER-PC,Lenovo,0,3,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,KATAGALAN CHAMPION,SHIPSOFFICE-PC1,SHIPSOFFICE-PC1,0,31,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,KATAGALAN CHAMPION,SHIPSOFFICE-PC2,SHIPSOFFICE-PC2,0,23,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,KATAGALAN WISDOM lll,BRIDGE-PC,BRIDGE-PC,0,19,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,KATAGALAN WISDOM lll,CHENGPC,CHENG-PC,0,17,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,KATAGALAN WISDOM lll,DPB-20230729YMP9,USER,0,18,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,KATAGALAN WISDOM lll,ECR-PC,ECR-PC,0,6,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,KATAGALAN WISDOM lll,EMAIL-PC,EMAIL-PC,0,6,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,KATAGALAN WISDOM lll,MASTER-PC,Master-PC,0,7,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,LAURENCE FRANCOISE,CHART-PC,CHART-PC,0,1,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,LAURENCE FRANCOISE,CHIEFENGINEER,UMMS,0,61,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,LAURENCE FRANCOISE,CHIEFOFFICER,mm,0,30,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,LAURENCE FRANCOISE,ECR-PC,ECR-PC,0,18,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,LAURENCE FRANCOISE,EMAIL-PC,EMAIL-PC,0,3,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,LAURENCE FRANCOISE,MASTER-PC,MASTER - LFC,0,3,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,LAURENCE FRANCOISE,SHIPS-OFFICE,SHIPS-OFFICE,0,23,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Lacon,CE,LACON CE,0,23,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Lacon,ECR-PC,DELL,0,28,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Lacon,EMAIL-PC,User,0,106,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Lacon,ENGINE-RM-PC2,USER,0,29,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Lacon,MASTERPC,user,0,17,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Lacon,SHIPOFFICE-PC,Dell,0,35,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Lacon,SHIPSOFFICE-PC2,USER,0,21,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Lacon,TRAINING-PC,user,0,41,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Lady Bellamelia,CE-PC,CE-PC,0,23,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Lady Bellamelia,CHART-PC,mm,0,65,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Lady Bellamelia,ECR,MM,0,40,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Lady Bellamelia,EMAIL-PC,mm,0,56,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Lady Bellamelia,LBM,LADYB,0,50,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Lady Bellamelia,SHIPOFF1,mm,0,22,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Lady Bellamelia,SHIPOFF2,mm,0,39,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Lord Byron,CHART-PC,PERSONALIZE,0,66,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Lord Byron,CHENG-PC,USER,0,54,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Lord Byron,ECR-PC,USER,0,74,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Lord Byron,ECR-PC2,DELL,0,20,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Lord Byron,MAIN-EMAIL-PC,DELL,0,25,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Lord Byron,MASTER,USER,0,67,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Lord Byron,OFFICE-PC1,User,0,67,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Lord Byron,OFFICE-PC2,USER,0,63,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Lord Byron,OFFICE-PC3,DELL,0,31,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,MAERSK KWANGYANG,CHART-PC,CHART-PC,0,28,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,MAERSK KWANGYANG,CHIEF-ENGINEER,CHIEF-ENGINEER,0,20,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,MAERSK KWANGYANG,ECR-PC,ECR-PC,0,19,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,MAERSK KWANGYANG,EMAIL-PC,EMAIL-PC,0,25,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,MAERSK KWANGYANG,LOADPC1,LOADPC1,0,19,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,MAERSK KWANGYANG,MASTER-PC,MASTER-PC,0,1,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,MAERSK KWANGYANG,OFFICE-PC1,OFFICE-PC1,0,3,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,MAERSK KWANGYANG,OFFICE-PC2,OFFICE-PC2,0,20,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,MAERSK KWANGYANG,SHIPSOFCLOAD-PC,Loadmaster,0,31,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Navigation OL,CREW,PORTAL,0,7,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Navigation OL,DESKTOP-BR9DKGC,Administrator,0,27,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Navigation OL,DESKTOP-HJ2A826,BRIDGE,0,63,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Navigation OL,DESKTOP-UAPLM21,user,0,56,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Navigation OL,ENGINEROOM-PC,ENGINEROOM,0,10,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Navigation OL,MASTER-PC,User,0,3,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Navigation OL,MVNAVIGATIONOL,NAVIG,0,13,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Navigation OL,PC-202002221047,ADMIN,0,39,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ROSE III,BRIDGE,ORY,0,38,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ROSE III,CCR,ORY,0,39,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ROSE III,CEO,ORY,0,39,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ROSE III,ECR,ORY,0,68,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ROSE III,ENGINE,ENGINE 2,0,17,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ROSE III,MINISERVER,PHOENIX,0,60,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ROSE III,MSO,ORY,0,48,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ROSE III,RRM,ORY,0,51,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,ROSE III,SHO,ORY,0,51,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,SAKIZAYA KALON,CHART-PC,DELL,0,21,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,SAKIZAYA KALON,CHENG-PC,CHENG-PC,0,23,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,SAKIZAYA KALON,CREW-PC,DELL,0,24,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,SAKIZAYA KALON,ECR-PC,ECR-PC,0,36,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,SAKIZAYA KALON,EMAIL-PC,EMAIL-PC,0,31,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,SAKIZAYA KALON,MASTER-PC,USER,0,34,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,SAKIZAYA KALON,SHIPS-OFFICE,SHIPS-OFFICE,0,25,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,TAO ACE,BRIDGE-PC,USER,0,64,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,TAO ACE,CCR-PC,PC,0,10,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,TAO ACE,CHENG-PC,USER,0,46,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,TAO ACE,CHINAMI-05LAC66,ADMINISTRATOR,0,8,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,TAO ACE,CHINAMI-LVD7HS6,ADMINISTRATOR,0,42,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,TAO ACE,DESKTOP-JU3IG9L,CCR PC2,0,21,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,TAO ACE,ECR-PC,TAO ACE,0,38,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,TAO ACE,ECR-PC2,USER,0,46,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,TAO ACE,MASTER-PC,master,0,4,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,THE HARMONY,ADP,User,0,53,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,THE HARMONY,Bridge,Bridge2,0,64,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,THE HARMONY,CHENG-PC,THE HARMONY,0,12,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,THE HARMONY,CHIEFENG-PC,OFFICE,0,1,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,THE HARMONY,DESKTOP-JVFU81I,Admin,0,34,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,THE HARMONY,ECR,USER,0,20,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,THE HARMONY,MASTER-CABINE,ADMIN,0,34,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,THE HARMONY,Main-communication,ACER,0,46,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,THE MOMENTUM,BACKUP-CHARTPC,pc,0,27,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,THE MOMENTUM,BRIDGE-PC,Bridge-PC,0,14,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,THE MOMENTUM,CHENGPC,Cheng-PC,0,34,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,THE MOMENTUM,DESKTOP-TQA0NUP,HP,0,8,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,THE MOMENTUM,MASTER-PC,HP,0,31,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,THE MOMENTUM,SHIPS-OFC,HP,0,12,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,THE MOMENTUM,SHIPSOFC1,CREW,0,13,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Unknown,DESKTOP-1LIR5A1,DTPADMIN,0,12,1,0,0,0,No,0,0,0,0,0,
+Testing EDR group,Unknown,DESKTOP-FCI9Q2E,NEHAD,0,3,1,0,0,0,No,0,0,0,0,0,
+Westport Maritime LLC,NICOLAS GS,BRIDGEPC,HP,0,11,1,0,0,0,No,0,0,0,0,0,
+Westport Maritime LLC,NICOLAS GS,CHENGPC,CH ENGR,0,38,1,0,0,0,No,0,0,0,0,0,
+Westport Maritime LLC,NICOLAS GS,CREWPC,HP,0,10,1,0,0,0,No,0,0,0,0,0,
+Westport Maritime LLC,NICOLAS GS,DESKTOP-VSF7Q79,HP,0,25,1,0,0,0,No,0,0,0,0,0,
+Westport Maritime LLC,NICOLAS GS,ECR-PC,ECR,0,85,1,0,0,0,No,0,0,0,0,0,
+Westport Maritime LLC,NICOLAS GS,MAINCHARTPC,CHART-MAIN,0,20,1,0,0,0,No,0,0,0,0,0,
+Westport Maritime LLC,NICOLAS GS,MASTER,MASTER,0,78,1,0,0,0,No,0,0,0,0,0,
+Wilson International Trading Pte Lt,AM OCEAN PRIDE,AMOP05,CHOFF,0,34,1,0,0,0,No,0,0,0,0,0,
+Wilson International Trading Pte Lt,AM OCEAN PRIDE,BACKUP-ADP,BackUp Adp,0,18,1,0,0,0,No,0,0,0,0,0,
+Wilson International Trading Pte Lt,AM OCEAN PRIDE,BRIDGE-PC,Main ADP,0,11,1,0,0,0,No,0,0,0,0,0,
+Wilson International Trading Pte Lt,AM OCEAN PRIDE,CHENG-PC,Cheng PC,0,5,1,0,0,0,No,0,0,0,0,0,
+Wilson International Trading Pte Lt,AM OCEAN PRIDE,DESKTOP-LP43IMA,ECR,0,28,1,0,0,0,No,0,0,0,0,0,
+Wilson International Trading Pte Lt,AM OCEAN PRIDE,ECR2,HP,0,16,1,0,0,0,No,0,0,0,0,0,
+Wilson International Trading Pte Lt,AM OCEAN PRIDE,MASTER-PC,Master-PC,0,25,1,0,0,0,No,0,0,0,0,0,
+Wilson International Trading Pte Lt,AM OCEAN SILVER,AM02,admin,0,49,1,0,0,0,No,0,0,0,0,0,
+Wilson International Trading Pte Lt,AM OCEAN SILVER,DESKTOP-74NGC39,CREW,0,19,1,0,0,0,No,0,0,0,0,0,
+Wilson International Trading Pte Lt,AM OCEAN SILVER,DESKTOP-JJS4J83,Ship crew,0,8,1,0,0,0,No,0,0,0,0,0,
+Wilson International Trading Pte Lt,AM OCEAN SILVER,DESKTOP-RF7HDGH,AM OCEAN SILVER,0,15,1,0,0,0,No,0,0,0,0,0,
+Wilson International Trading Pte Lt,AM OCEAN SILVER,EMAIL-PC,Email-PC,0,25,1,0,0,0,No,0,0,0,0,0,
+Wilson International Trading Pte Lt,AM OCEAN SILVER,MAIN-ADP,MAIN ADP,0,19,1,0,0,0,No,0,0,0,0,0,
+Wilson International Trading Pte Lt,AM OCEAN STAR,AMOS05-B,lecoo,0,10,1,0,0,0,No,0,0,0,0,0,
+Wilson International Trading Pte Lt,AM OCEAN STAR,AMOS07-B,LECOO,0,16,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,AMIS GLORY,CHART-PC,CHART-PC,0,24,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,AMIS GLORY,CHENG-PC,CHENG-PC,0,24,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,AMIS GLORY,DESKTOP-GM1N2FM,12,0,22,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,AMIS GLORY,DESKTOP-GRH3IOF,OFFICER-PC,0,45,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,AMIS GLORY,ECR-PC,ECR-PC,0,20,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,AMIS GLORY,EMAIL-PC,EMAIL-PC,0,55,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,AMIS GLORY,MASTER-PC,MASTER-PC,0,33,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,AMIS STAR,CE-PC,Chief Engineer,0,23,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,AMIS STAR,DESKTOP-6CSULC3,AMIS STAR,0,46,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,AMIS STAR,DESKTOP-MAP825S,acer,0,37,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,AMIS STAR,ECR-PC2,ECR PC 1,0,28,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,AMIS STAR,MASTER-PC,HP,0,27,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,AMIS STAR,SHIPS-OFFICE,SHIPS OFFICE,0,20,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,AMIS WISDOM VI,DESKTOP-S6OM5H8,TANHC,0,36,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,AMIS WISDOM VI,EMAIL-PC,FUTUTEW,0,36,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,AMIS WISDOM VI,MASTER-PC,2023,0,40,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,AMIS WISDOM VI,USER010,USER,0,35,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,BUNUN DYNASTY,CHART-BACKUP,PC,0,31,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,BUNUN DYNASTY,CHART-MAIN,CHART-MAIN,0,42,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,BUNUN DYNASTY,CHIEF-ENGR,PC,0,41,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,BUNUN DYNASTY,COMMUNICATION-PC,EMAIL-PC,0,22,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,BUNUN DYNASTY,ECR-PC,ECR BUNUN DYNASTY,0,27,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,BUNUN DYNASTY,EMAIL-PC,EMAIL-PC,0,28,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,BUNUN DYNASTY,SHIPOFFICE,PC,0,39,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,BUNUN DYNASTY,USER99,USER,0,44,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,OCEAN VICTORY,CCR-PC,CHIEF OFFICER,0,46,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,OCEAN VICTORY,CHART-BACKUP,pma,0,42,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,OCEAN VICTORY,CHART-MAIN,USER,0,79,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,OCEAN VICTORY,CHENG-PC,TOUCH,0,36,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,OCEAN VICTORY,ECR-PC,USER,0,23,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,OCEAN VICTORY,EMAIL-PC,EMAIL-PC,0,56,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,OCEAN VICTORY,LOADING-PC,LOADING-PC,0,19,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,OCEAN VICTORY,MASTER-PC,MASTER-PC,0,39,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,PAPORA WISDOM,DESKTOP-2IQFPO1,DELL,0,4,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,PAPORA WISDOM,DESKTOP-6QAAGEE,DELL,0,50,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,PAPORA WISDOM,DESKTOP-D85I5IU,USER,0,22,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,PAPORA WISDOM,DESKTOP-HKGE2TN,Admin-PC,0,29,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,PAPORA WISDOM,DESKTOP-U4PNBV9,User-Pc,0,24,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,PAPORA WISDOM,EMAIL-PC,User,0,1,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,PAPORA WISDOM,SHIPOFFICEPC1,WINDOWS,0,3,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA DIAMOND,CHART-BACKUP,HP,0,33,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA DIAMOND,CHARTMAINPC,SAKIZAYA DIAMOND,0,22,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA DIAMOND,DESKTOP-1UQP2GR,pc,0,25,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA DIAMOND,DESKTOP-3PUA5H1,CHIEFMATE-PC,0,2,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA DIAMOND,ECR-PC2,Chief Engineer,0,25,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA DIAMOND,EMAIL-PC,CHENG-PC,0,12,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA DIAMOND,MASTER-PC,MASTER-PC,0,11,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA DIAMOND,SHIPS-OFFICE,SHIPS-OFFICE,0,1,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA FUTURE,BRIDGE-LAPTOP,PC,0,39,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA FUTURE,CHART-BACKUP,MM,0,46,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA FUTURE,DESKTOP-SKQD3VL,HP,0,35,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA FUTURE,ECR-PC,PC,0,30,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA FUTURE,EMAIL-PC,MAILPC,0,37,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA FUTURE,MASTER-PC,USER,0,26,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA FUTURE,USER051,USER,0,66,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA HERO,BRIDGE-COMMONPC,Sakizaya Hero,0,36,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA HERO,CHART-BACKUP,PC,0,59,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA HERO,CHART-PC,pc,0,55,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA HERO,CHENG-PC,ADMIN,0,32,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA HERO,ECR-PC,C-ENG,0,21,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA HERO,ECR-PC1,PC,0,15,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA HERO,MASTER-PC,MASTER CABIN PC,0,31,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA HERO,SHIPS-OFFICE2,USER,0,64,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA HERO,SHIPSOFFICE-PC,SAKIZAYA HERO,0,44,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA TREASURE,BRIDGE-PC1,USER,0,64,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA TREASURE,BRIDGE-PC2,USER,0,68,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA TREASURE,CE-PC,Chief Engineer,0,12,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA TREASURE,ECR,USER,0,48,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA TREASURE,MASTER-PC,USER,0,31,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA TREASURE,SHIPOFF-PC,User,0,20,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA VICTORY,CCR-2,CCR-2,0,20,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA VICTORY,CHENG-PC,CHENG-PC,0,29,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA VICTORY,DESKTOP-07GUVDH,HP,0,22,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA VICTORY,DESKTOP-E9Q7AQ1,CHART-PC,0,25,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA VICTORY,ECR-PC,ECR-PC,0,35,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA VICTORY,EMAIL-PC,EMAIL-PC,0,43,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,SAKIZAYA VICTORY,MASTER-PC,MASTER-PC,0,2,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,TAO BRAVE,CHART-BACKUP,TOUCH,0,16,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,TAO BRAVE,CHART-MAIN,TOUCH,0,52,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,TAO BRAVE,DESKTOP-3PDNMEG,ECR-PC,0,12,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,TAO BRAVE,DESKTOP-CU8SP3O,SHIP OFFICE 1,0,14,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,TAO BRAVE,DESKTOP-N46BFQ4,Ship Office 1,0,10,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,TAO BRAVE,EMAIL-PC,PC,0,52,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,TAO BRAVE,LAPTOP-JHBDEFI8,CHIEF ENGINEER PC,0,21,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,TAO BRAVE,MASTER-PC,PC,0,47,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,TAO BRAVE,SHIPS-OFFICE2,TOUCH,0,44,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,TAO MARINER,CE-PC,AMITI,0,19,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,TAO MARINER,DESKTOP-IBC78KH,HP,0,13,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,TAO MARINER,DESKTOP-VKRMBR2,ADMINISTRATOR,0,28,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,TAO MARINER,EMAIL-PC,EMAIL-PC,0,5,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,TAO MARINER,LOAD-CAL-PC,USER,0,7,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,TAO MARINER,MASTER-PC,MASTER-PC,0,20,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,TAO STAR,BRIDGE-NEWPC,ADMIN,0,34,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,TAO STAR,CHART-PC1,ADMINISTRATOR,0,60,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,TAO STAR,CHIEFENGRPC,PC,0,40,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,TAO STAR,DESKTOP-41P79V4,PC,0,18,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,TAO STAR,DESKTOP-61QEBTR,Ship-Office2,0,11,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,TAO STAR,DESKTOP-B35J0CU,DELL,0,26,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,TAO STAR,ECR-PC,MISHRA,0,10,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,TAO STAR,SHIPS-OFFICE1,TAO STAR,0,26,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,YAMI BENEFIT,BRIDGE,USER,0,49,1,0,0,0,No,0,0,0,0,0,
+Wisdom Marine Lines Sa,YAMI BENEFIT,GM0ML70T,User,0,37,1,0,0,0,No,0,0,0,0,0,
+testing-edr-group2_Policy Testing,Unknown,DESKTOP-K5LNGI5,otnon,0,3,1,0,0,0,No,0,0,0,0,0,

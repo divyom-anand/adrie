@@ -1,0 +1,32 @@
+# mapping.txt — Variable to Meaning Mapping
+
+{{vname}}           : Vessel name
+{{owner}}           : Vessel owner / operator
+{{vtype}}           : Vessel type (Bulk, Tanker, Container, etc.)
+{{imo}}             : IMO registration number
+{{conc}}            : Asset with highest number of events
+{{conc2}}           : Asset with second highest number of events
+{{conc-c}}          : Critical concentration asset (CHART/ECR/MASTER/BRIDGE)
+{{ta}}              : Total assets on vessel
+{{al}}              : Assets with events
+{{hh}}              : Total hostile hits
+{{te}}              : Total number of events
+{{ca}}              : Total critical assets
+{{cat}}             : Critical assets touched (affected)
+{{bl}}              : Blocked incidents
+{{del}}             : Deleted incidents
+{{qt}}              : Quarantined incidents
+{{dinf}}            : Disinfected incidents
+{{term}}            : Terminated incidents
+{{tr}}              : Tamper records
+{{mr}}              : Malicious records
+{{im}}              : Mitigated incidents (Blocked + Deleted + Quarantined + etc.)
+{{backup_status}}   : Backup status (fresh/verified/stale)
+{{rr}}              : Raw risk rating (pre-mitigation)
+{{fr}}              : Final residual risk rating (post mitigation)
+{{EPA}}             : Event per asset ratio
+{{HKH_norm}}        : Hostile hit normalization metric
+{{C_base}}          : Base consequence rating
+{{c_adj}}           : Adjusted consequence rating after backups
+{{rr_val}}          : Raw risk numeric value
+{{fr_val}}          : Final risk numeric value

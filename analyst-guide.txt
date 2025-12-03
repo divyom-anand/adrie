@@ -1,0 +1,92 @@
+Analyst Guide – Post Report Generation
+Objective
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+This guide outlines the standard steps that every analyst must follow after the creation of each automated report to ensure consistency, accuracy, and visual quality.
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+1. Update Risk Image (Page 3)
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Locate the Risk Image on Page 3 of the report.
+
+Change the image according to the risk severity mentioned in the report.
+
+Example:
+
+Low Risk → Green indicator
+
+Medium Risk → Yellow indicator
+
+High Risk → Red indicator
+
+Ensure the image is properly aligned and scaled for a professional look.
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+2. Review and Clean Data Tables
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Go through all data tables in the report.
+
+Remove extra or empty rows if they are not required.
+
+Check for and clean any unformatted, duplicated, or incorrect data.
+
+Pay special attention to:
+
+Text containing special characters (e.g., #, @, ?, etc.)
+
+Misaligned columns or data shifts.
+
+Ensure column headers and values are consistent and clearly readable.
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+3. Update Pie Chart Values
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Locate the Pie Chart section in the report.
+
+The numerical values for the chart are provided in the text above the chart.
+
+Manually update the pie chart values to match those provided.
+
+Verify that:
+
+All segments are correctly labeled.
+
+Percentages add up to 100%.
+
+Colors are consistent with previous reports or the reporting template.
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+4. Visual and Formatting Review
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Before finalizing the report:
+
+Ensure all text is uniformly formatted (font, color, size, spacing).
+
+Check page margins and element alignment.
+
+Verify that charts, images, and tables are visually appealing and not distorted.
+
+The report should look clean, professional, and ready for presentation.
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+5. Cross-Verification with Raw Data - If Needed
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Each report has a mapped raw Excel file located in the “Automated Scripts” folder.
+
+Use this file to cross-check data values for accuracy.
+
+Remove the “Stats” sheet from the raw Excel file — it is not required for reporting purposes.
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+6. Final Quality Check
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Perform a quick scan of the entire document for:
+
+Missing labels or values
+
+Broken charts or references
+
+Any leftover notes or placeholder text
+
+Save the finalized report in the appropriate project/report folder, using the standard naming convention (e.g., ProjectName_Report_October2025.pdf).
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+7. Submission
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Once reviewed and finalized:
+
+Submit the completed report to the designated lead/reviewer.
+
+Mention in your submission email if any data discrepancies or formatting issues were observed and corrected.
